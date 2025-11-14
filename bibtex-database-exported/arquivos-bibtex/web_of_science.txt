@@ -1,0 +1,1004 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT C
+AU Zdun, Uwe
+   Navarro, Elena
+   Leymann, Frank
+BE Maximilien, M
+   Vallecillo, A
+   Wang, J
+   Oriol, M
+TI Ensuring and Assessing Architecture Conformance to Microservice
+   Decomposition Patterns
+SO SERVICE-ORIENTED COMPUTING, ICSOC 2017
+SE Lecture Notes in Computer Science
+VL 10601
+BP 411
+EP 429
+DI 10.1007/978-3-319-69035-3_29
+DT Proceedings Paper
+PD 2017
+PY 2017
+AB Microservice-based software architecture design has been widely
+   discussed, and best practices have been published as architecture design
+   patterns. However, conformance to those patterns is hard to ensure and
+   assess automatically, leading to problems such as architectural drift
+   and erosion, especially in the context of continued software evolution
+   or large-scale microservice systems. In addition, not much in the
+   component and connector architecture models is specific (only) to the
+   microservices approach, whereas other aspects really specific to that
+   approach, such as independent deployment of microservices, are usually
+   modeled in other views or not at all. We suggest a set of constraints to
+   check and metrics to assess architecture conformance to microservice
+   patterns. In comparison to expert judgment derived from the patterns, a
+   subset of these constraints and metrics shows a good relative
+   performance and potential for automation.
+CT 15th International Conference on Service-Oriented Computing (ICSOC)
+CY NOV 13-16, 2017
+CL Malaga, SPAIN
+RI Zdun, Uwe/AFR-2161-2022; Navarro, Elena/I-7452-2013; Leymann, Frank/I-2070-2016
+OI Navarro, Elena/0000-0001-9496-6890; Leymann, Frank/0000-0002-9123-259X
+ZB 0
+ZR 0
+ZA 0
+Z8 0
+TC 32
+ZS 0
+Z9 32
+SN 0302-9743
+EI 1611-3349
+BN 978-3-319-69034-6; 978-3-319-69035-3
+DA 2017-01-01
+UT WOS:000897171000029
+ER
+
+PT C
+AU Sakai, Masaru
+   Takahashi, Kensuke
+BE Varga, P
+   Granville, LZ
+   Galis, A
+   Godor, I
+   Limam, N
+   Chemouil, P
+   Francois, J
+   Pahl, M
+TI Constructing a service process model based on distributed tracing for
+   conformance checking of microservices
+SO PROCEEDINGS OF THE IEEE/IFIP NETWORK OPERATIONS AND MANAGEMENT SYMPOSIUM
+   2022
+SE IEEE IFIP Network Operations and Management Symposium
+DI 10.1109/NOMS54207.2022.9789804
+DT Proceedings Paper
+PD 2022
+PY 2022
+AB In recent years, microservices architectures have become widespread,
+   where services are divided into smaller pieces, communicate with each
+   other, and operate in chains. Distributed tracing, which tracks the
+   processing of user requests, is used to analyze and visualize
+   microservices. In this paper, the trace data obtained from the
+   distributed tracing is divided based on the parent-child relationship
+   and converted into an event log. In addition, process discovery is
+   performed on each of the split event logs to estimate the relationships
+   between microservice processes. Then, generate a normal Petri net model
+   that can reproduce each event log. Finally, the test trace data is used
+   to verify the suitability of the Petri net model. We constructed a
+   service model for two sample microservices with different scales and
+   distributed tracing implementations and demonstrated the proposed
+   method's feasibility through conformance checking using test trace data.
+CT IEEE/IFIP Network Operations and Management Symposium
+CY APR 25-29, 2022
+CL ELECTR NETWORK
+SP IEEE; IEEE Commun Soc; IFIP
+RI Sakai, Masaru/R-3927-2018
+Z8 0
+ZA 0
+ZS 0
+ZB 0
+TC 1
+ZR 0
+Z9 1
+SN 1542-1201
+BN 978-1-6654-0601-7
+DA 2022-09-21
+UT WOS:000851572700060
+ER
+
+PT C
+AU Ntentos, Evangelos
+   Zdun, Uwe
+   Plakidas, Konstantinos
+   Geiger, Sebastian
+GP IEEE COMP SOC
+TI Semi-automatic Feedback for Improving Architecture Conformance to
+   Microservice Patterns and Practices
+SO 2021 IEEE 18TH INTERNATIONAL CONFERENCE ON SOFTWARE ARCHITECTURE (ICSA)
+BP 36
+EP 46
+DI 10.1109/ICSA51549.2021.00012
+DT Proceedings Paper
+PD 2021
+PY 2021
+AB Microservices are one of the most recommended architectural styles for
+   distributed applications that support independent development and
+   deployment, enable rapid release, and are highly scalable and polyglot.
+   Many well-established patterns and best practices have been documented
+   in the literature. As there are many such guidances, they have numerous
+   interdependencies, and system designs must adhere to many other
+   architecture constraints, too, implementations do not always conform to
+   those guidances. In complex or large systems, it can be hard and tedious
+   to spot violations. Our work aims to offer automated support for
+   architecting during the continuous evolution of microservice-based
+   systems. More specifically we aim to provide the foundations for an
+   automated approach for architecture reconstruction, assessing
+   conformance to patterns and practices specific for microservice
+   architectures, and detect possible violations. Based on this, we provide
+   actionable options to architects for improving architecture conformance
+   as part of a continuous feedback loop. That is, our goal is to support
+   architecting in the context of continuous delivery practices, where
+   architecture violations are continuously analyzed and fix options are
+   continuously suggested.
+CT 18th IEEE International Conference on Software Architecture (ICSA)
+CY MAR 22-26, 2021
+CL Infos e V, ELECTR NETWORK
+HO Infos e V
+SP IEEE; IEEE Comp Soc
+RI Zdun, Uwe/AFR-2161-2022; Geiger, Sebastian/D-4460-2013
+ZR 0
+Z8 0
+TC 11
+ZB 0
+ZS 0
+ZA 0
+Z9 11
+BN 978-1-7281-6260-7
+DA 2021-08-20
+UT WOS:000675593000005
+ER
+
+PT J
+AU Ntentos, Evangelos
+   Zdun, Uwe
+   Plakidas, Konstantinos
+   Geiger, Sebastian
+TI Evaluating and Improving Microservice Architecture Conformance to
+   Architectural Design Decisions
+SO Zenodo
+DI http://dx.doi.org/10.5281/ZENODO.5543262
+DT Software
+PD 2021-10-26
+PY 2021
+AB Data of the study "Evaluating and Improving Microservice Architecture
+   Conformance to Architectural Design Decisions". The .zip file contains
+   the models and the sourcecode of the violation detection and violation
+   fixes algorithms produced for this study. Copyright: Creative Commons
+   Attribution 4.0 International Open Access
+ZB 0
+ZA 0
+TC 0
+Z8 0
+ZR 0
+ZS 0
+Z9 0
+DA 2024-11-21
+UT DRCI:DATA2021225022930660
+ER
+
+PT J
+AU Ntentos, Evangelos
+   Zdun, Uwe
+   Plakidas, Konstantinos
+   Geiger, Sebastian
+TI Evaluating and Improving Microservice Architecture Conformance to
+   Architectural Design Decisions
+SO Zenodo
+DI http://dx.doi.org/10.5281/ZENODO.5543261
+DT Software
+PD 2021-10-26
+PY 2021
+AB Data of the study "Evaluating and Improving Microservice Architecture
+   Conformance to Architectural Design Decisions". The .zip file contains
+   the models and the sourcecode of the violation detection and violation
+   fixes algorithms produced for this study. Copyright: Creative Commons
+   Attribution 4.0 International Open Access
+TC 0
+ZA 0
+ZR 0
+Z8 0
+ZB 0
+ZS 0
+Z9 0
+DA 2024-11-21
+UT DRCI:DATA2021225022930659
+ER
+
+PT J
+AU Ntentos, Evangelos
+   Zdun, Uwe
+   Plakidas, Konstantinos
+   Geiger, Sebastian
+TI Evaluating and Improving Microservice Architecture Conformance to
+   Architectural Design Decisions
+SO Zenodo
+DI http://dx.doi.org/10.5281/ZENODO.5549970
+DT Software
+PD 2021-10-26
+PY 2021
+AB Data of the study "Evaluating and Improving Microservice Architecture
+   Conformance to Architectural Design Decisions". The .zip file contains
+   the models and the sourcecode of the violation detection and violation
+   fixes algorithms produced for this study. Copyright: Creative Commons
+   Attribution 4.0 International Open Access
+ZA 0
+ZR 0
+TC 0
+Z8 0
+ZB 0
+ZS 0
+Z9 0
+DA 2024-11-21
+UT DRCI:DATA2021225022930778
+ER
+
+PT J
+AU Ntentos, Evangelos
+   Zdun, Uwe
+   Plakidas, Konstantinos
+   Geiger, Sebastian
+TI Evaluating and Improving Microservice Architecture Conformance to
+   Architectural Design Decisions
+SO Zenodo
+DI http://dx.doi.org/10.5281/ZENODO.5549978
+DT Software
+PD 2021-10-26
+PY 2021
+AB Data of the study "Evaluating and Improving Microservice Architecture
+   Conformance to Architectural Design Decisions". The .zip file contains
+   the models and the sourcecode of the violation detection and violation
+   fixes algorithms produced for this study. Copyright: Creative Commons
+   Attribution 4.0 International Open Access
+TC 0
+ZS 0
+Z8 0
+ZA 0
+ZB 0
+ZR 0
+Z9 0
+DA 2024-11-21
+UT DRCI:DATA2021225022930779
+ER
+
+PT J
+AU Ntentos, Evangelos
+   Zdun, Uwe
+   Plakidas, Konstantinos
+   Geiger, Sebastian
+TI Evaluating and Improving Microservice Architecture Conformance to
+   Architectural Design Decisions
+SO Zenodo
+DI http://dx.doi.org/10.5281/ZENODO.5549962
+DT Software
+PD 2021-10-26
+PY 2021
+AB Data of the study "Evaluating and Improving Microservice Architecture
+   Conformance to Architectural Design Decisions". The .zip file contains
+   the models and the sourcecode of the violation detection and violation
+   fixes algorithms produced for this study. Copyright: Creative Commons
+   Attribution 4.0 International Open Access
+TC 0
+ZA 0
+ZS 0
+Z8 0
+ZR 0
+ZB 0
+Z9 0
+DA 2024-11-21
+UT DRCI:DATA2021225022930777
+ER
+
+PT R
+AU Ntentos, Evangelos
+   Zdun, Uwe
+   Plakidas, Konstantinos
+   Geiger, Sebastian
+TI Data from paper: Semi-automatic Feedback for Improving Architecture
+   Conformance to Microservice Patterns and Practices
+SO Zenodo
+DI http://dx.doi.org/10.5281/ZENODO.4491583
+DT Data set
+PD 2021-03-02
+PY 2021
+AB All the data of the studySemi-automatic Feedback for Improving
+   Architecture Conformance to Microservice Patterns and Practices. The
+   filecontainsall the scripts and models of this study Copyright: Creative
+   Commons Attribution 4.0 International Open Access
+TC 0
+Z8 0
+ZS 0
+ZA 0
+ZR 0
+ZB 0
+Z9 0
+DA 2024-11-21
+UT DRCI:DATA2021063021337709
+ER
+
+PT R
+AU Ntentos, Evangelos
+   Zdun, Uwe
+   Plakidas, Konstantinos
+   Geiger, Sebastian
+TI Data from paper: Semi-automatic Feedback for Improving Architecture
+   Conformance to Microservice Patterns and Practices
+SO Zenodo
+DI http://dx.doi.org/10.5281/ZENODO.4491582
+DT Data set
+PD 2021-03-02
+PY 2021
+AB All the data of the studySemi-automatic Feedback for Improving
+   Architecture Conformance to Microservice Patterns and Practices. The
+   filecontainsall the scripts and models of this study Copyright: Creative
+   Commons Attribution 4.0 International Open Access
+ZA 0
+Z8 0
+TC 0
+ZS 0
+ZB 0
+ZR 0
+Z9 0
+DA 2024-11-21
+UT DRCI:DATA2021063021337708
+ER
+
+PT C
+AU Queval, Pierre-Jean
+   Zdun, Uwe
+BE Tekinerdogan, B
+   Trubiani, C
+   Tibermacine, C
+   Scandurra, P
+   Cuesta, CE
+TI Extracting the Architecture of Microservices: An Approach for
+   Explainability and Traceability
+SO SOFTWARE ARCHITECTURE, ECSA 2023
+SE Lecture Notes in Computer Science
+VL 14212
+BP 346
+EP 353
+DI 10.1007/978-3-031-42592-9_24
+DT Proceedings Paper
+PD 2023
+PY 2023
+AB The polyglot nature of microservice architectures and the need for high
+   reliability in security analyses pose unique challenges that existing
+   approaches to automatic architecture recovery often fail to address.
+   This article proposes an approach for extracting detailed architecture
+   models from polyglot microservice source code focusing on explainability
+   and traceability. The approach involves abstracting code navigation as a
+   tree structure, using an exploratory algorithm to detect architectural
+   aspects, and providing a set of generic detectors as input. The
+   architecture models are automatically annotated with detailed
+   information that makes them useful for architecture conformance checking
+   and violation fixing. Our case studies of microservice software systems
+   validate the usefulness of our approach, providing insights into its
+   completeness, accuracy, and effectiveness for software architecture
+   tasks.
+CT 17th European Conference on Software Architecture (ECSA)
+CY SEP 18-22, 2023
+CL Istanbul, TURKEY
+SP Springer
+RI Zdun, Uwe/AFR-2161-2022
+Z8 0
+ZR 0
+ZS 0
+ZB 0
+ZA 0
+TC 1
+Z9 1
+SN 0302-9743
+EI 1611-3349
+BN 978-3-031-42591-2; 978-3-031-42592-9
+DA 2024-10-22
+UT WOS:001310754200024
+ER
+
+PT P
+AU DU L
+   JIN X
+   SUN X
+   LI Q
+   LIU H
+TI Tool integration based micro-based service            architecture test
+   method, involves conducting first            write unit test on consumer
+   side to send request to            interface, performing comprehensive
+   automated testing            to complete partial microservice test
+PN CN110990262-A; CN110990262-B
+AE ANHUI JIYUAN INSPECTION & TESTING TECHNO; ELECTRIC POWER RES INST STATE
+   GRID ZHEJI; STATE GRID INFORMATION & TELECOM GROUP; STATE GRID CORP
+   CHINA; STATE GRID ZHEJIANG ELECTRIC POWER CO
+AB 
+   NOVELTY - The method involves counting coverage of unit               
+   tests in process by using Jenkins tool, and                displaying
+   results on a task page as a TXT report.                Integration tests
+   and automatically communication                check process are are
+   performed between micro                services and external services of
+   external modules.                Component testing is conducted to
+   simulate a                virtual application programming interface
+   (API) for                microservice calls by using Mountebank.
+   Consumer                contract test, first write unit test are
+   conducted                on a consumer side to send a request to an     
+   interface. Comprehensive automated testing is                performed
+   by TeamCity tools to complete partial                microservice test.
+   USE - Tool integration based micro-based service               
+   architecture test method.
+   ADVANTAGE - The method enables realizing micro-service               
+   architecture under automatic test flow and                improving test
+   efficiency and accuracy.
+Z9 0
+DA 2020-05-04
+UT DIIDW:2020316262
+ER
+
+PT J
+AU Singjai, Apitchaka
+   Zdun, Uwe
+TI Conformance assessment of Architectural Design Decisions on API endpoint
+   designs derived from domain models
+SO JOURNAL OF SYSTEMS AND SOFTWARE
+VL 193
+AR 111433
+DI 10.1016/j.jss.2022.111433
+DT Article
+PD NOV 2022
+PY 2022
+AB Context: Domain-driven design (DDD) is commonly used to design
+   microservices. A crucial aspect of microservice design is API design,
+   which includes the design of API endpoints.
+   Objective: Our objective is to automate the assessment of conformance to
+   Architectural Design Decisions (ADDs) on the interrelation of DDD and
+   APIs. In particular, we studied link mapping, API operation design, and
+   resource segregation as API endpoint design issues that are linked to
+   domain model design. We particularly aim to address conformance checking
+   in the context of frequent release practices, as frequent manual
+   conformance checking is difficult or infeasible.
+   Methods: We suggest a new approach for the automated assessment of
+   conformance to ADD options. The approach suggests automated detectors to
+   detect ADD options selected in a given API endpoint design, as well as
+   an assessment scoring scheme based on empirical results. For the
+   evaluation of our approach, we first manually created a ground truth for
+   12 cases in a multi-case study, and then compared the results of our
+   automated detectors to the ground truth for each of those cases.
+   Results: With our approach, all ADD options in our multi-case study
+   possibly can be automatically detected. Without further improvements,
+   our approach identifies 83% of the decision points in the multi-case
+   study correctly. A statistical analysis of our data shows only a
+   negligible effect size for differences to the ground truth.
+   Conclusion: Our new approach provides a pragmatic method for automated
+   detection of conformance to ADDs on the interrelation of DDD and APIs.
+   The approach can support the continuous analysis of API endpoint
+   designs. (c) 2022 The Authors. Published by Elsevier Inc. This is an
+   open access article under the CC BY license
+   (http://creativecommons.org/licenses/by/4.0/).
+RI Zdun, Uwe/AFR-2161-2022; Zdun, Uwe/
+OI Zdun, Uwe/0000-0002-6233-2591
+ZA 0
+ZR 0
+ZS 0
+ZB 0
+TC 1
+Z8 0
+Z9 1
+SN 0164-1212
+EI 1873-1228
+DA 2023-04-30
+UT WOS:000967989300004
+ER
+
+PT J
+AU Filippone, Gianluca
+   Pompilio, Claudio
+   Autili, Marco
+   Tivoli, Massimo
+TI An architectural style for scalable choreography-based
+   microservice-oriented distributed systems
+SO COMPUTING
+VL 105
+IS 9
+SI SI
+BP 1933
+EP 1956
+DI 10.1007/s00607-022-01139-5
+EA DEC 2022
+DT Article
+PD SEP 2023
+PY 2023
+AB Service choreographies are a versatile approach for building
+   service-based distributed systems. Many approaches can be found in the
+   literature tackling different aspects of service choreographies, such as
+   choreography realizability and conformance checking, distributed
+   coordination, formal choreographic languages, and scalability. As of
+   today, choreography scalability has not been specifically addressed
+   through approaches that also consider coordination issues while still
+   decoupling these two related aspects. Scalability is one of the most
+   important properties to be considered when building distributed systems.
+   It enhances the user-perceived performances and influences the overall
+   dependability of the system. In particular, load scalability allows
+   distributed service-oriented systems to effectively handle varying loads
+   without suffering performance degradation. In this direction,
+   microservice-based systems are able to scale thanks to the possibility
+   of replicating those microservices exposed to growing loads,
+   distributing their workload among different instances. By leveraging on
+   our experience in coordinating service choreographies, in this paper, we
+   propose a layered architectural style that allows to realize scalable
+   microservice-oriented choreographies. The architecture integrates a
+   fully-distributed coordination layer capable of ensuring the correct
+   interactions and a load-balancing layer that allows to balance of
+   coordinated requests. We discuss the properties of the proposed
+   architectural style and evaluate its benefits on user-perceived
+   performances.
+RI Filippone, Gianluca/LIG-8183-2024; AUTILI, Marco/AAG-7127-2020; Tivoli, Massimo/A-7289-2008; AUTILI, Marco/; Pompilio, Claudio/; Filippone, Gianluca/
+OI AUTILI, Marco/0000-0001-5951-1567; Pompilio,
+   Claudio/0000-0002-7925-6943; Filippone, Gianluca/0000-0001-8908-6960
+ZS 0
+ZA 0
+ZB 0
+TC 0
+Z8 0
+ZR 0
+Z9 0
+SN 0010-485X
+EI 1436-5057
+DA 2022-12-28
+UT WOS:000897470300001
+ER
+
+PT B
+AU Zhang, Jianqing
+Z2  
+TI Secure multicast for power grid communications
+DT Dissertation/Thesis
+PD Jan 01 2010
+PY 2010
+TC 0
+ZS 0
+ZR 0
+ZB 0
+Z8 0
+ZA 0
+Z9 0
+BN 978-1-124-63916-1
+UT PQDT:58133544
+ER
+
+PT B
+AU Muckelbauer, Patrick Andrew
+Z2  
+TI Structural subtyping in a distributed object system
+DT Dissertation/Thesis
+PD Jan 01 1996
+PY 1996
+ZB 0
+TC 0
+ZR 0
+ZA 0
+ZS 0
+Z8 0
+Z9 0
+BN 978-0-591-03978-8
+UT PQDT:64464853
+ER
+
+PT C
+AU Ntentos, Evangelos
+   Zdun, Uwe
+   Plakidas, Konstantinos
+   Geiger, Sebastian
+BE Hacid, H
+   Kao, O
+   Mecella, M
+   Moha, N
+   Paik, HY
+TI Evaluating and Improving Microservice Architecture Conformance to
+   Architectural Design Decisions
+SO SERVICE-ORIENTED COMPUTING (ICSOC 2021)
+SE Lecture Notes in Computer Science
+VL 13121
+BP 188
+EP 203
+DI 10.1007/978-3-030-91431-8_12
+DT Proceedings Paper
+PD 2021
+PY 2021
+AB Microservices are a commonly used architectural style targeting
+   independent development, deployment, and release of services, as well as
+   supporting polyglot capabilities and rapid release strategies. This
+   depends on the presence of certain software architecture qualities. A
+   number of architecture patterns and best practices that support the
+   required qualities have been proposed in the literature, but usually in
+   isolation of one another. Additionally, in real-world systems, assessing
+   conformance to these patterns and practices and detecting possible
+   violations is a significant challenge. For small-scale systems of a few
+   services, a manual assessment and violation detection by an expert is
+   probably both accurate and sufficient. However, for industrial-scale
+   systems of several hundred or more services, manual assessment and
+   violation detection is laborious and likely leads to inaccurate results.
+   Furthermore, manual assessment is impractical for rapidly evolving and
+   frequently released system architectures. In this work we examine a
+   subset of microservice-relevant patterns, and propose a method for the
+   semi-automatic detection and resolution of conformance violations. Our
+   aim is to assist the software architect by providing a set of possible
+   fix options and generating models of "fixed" architectures.
+CT 19th International Conference on Service-Oriented Computing (ICSOC)
+CY NOV 22-25, 2021
+CL ELECTR NETWORK
+RI Zdun, Uwe/AFR-2161-2022; Geiger, Sebastian/D-4460-2013; Zdun, Uwe/
+OI Zdun, Uwe/0000-0002-6233-2591
+ZR 0
+Z8 0
+ZB 0
+ZS 0
+ZA 0
+TC 2
+Z9 2
+SN 0302-9743
+EI 1611-3349
+BN 978-3-030-91430-1; 978-3-030-91431-8
+DA 2021-01-01
+UT WOS:000899291500012
+ER
+
+PT J
+AU Zhong, Chenxing
+   Zhang, He
+   Huang, Huang
+   Chen, Zhikun
+   Li, Chao
+   Liu, Xiaodong
+   Li, Shanshan
+TI DOMICO: Checking conformance between domain models and implementations
+SO SOFTWARE-PRACTICE & EXPERIENCE
+VL 54
+IS 4
+SI SI
+BP 595
+EP 616
+DI 10.1002/spe.3272
+EA OCT 2023
+DT Article
+PD APR 2024
+PY 2024
+AB As a predominant design method for microsservices architecture (MSA),
+   domain-driven design (DDD) utilizes a series of standard patterns in
+   both models and implementations to effectively support the design of
+   architectural elements. However, an implementation may deviate from its
+   original domain model that uses certain patterns. The deviation between
+   a domain model and its implementation is a type of architectural drift,
+   which needs to be detected promptly. This paper proposes an approach,
+   namely DOMICO, to check the conformance between the domain model and its
+   implementation, by which the conformance is formalized by defining eight
+   common structural patterns of domain modeling and their representations
+   in both models and the corresponding source code. Based on the
+   formalization, our approach can not only identify the discrepancies
+   (e.g., divergence, absence, and modification) with respect to pattern
+   elements, but also detect possible violations of 24 compliance rules
+   imposed by the patterns. To validate DOMICO, we performed a case study
+   to investigate its use in a supply chain project and its performance.
+   The results show that DOMICO can accurately identify 100% inconsistency
+   issues in the cases examined. As the first conformance checking approach
+   for DDD, DOMICO can be integrated into the regular domain modeling
+   process and help ensure the conformity of microservice implementations
+   to models.
+RI Shan-Shan, Li/Q-9503-2017
+ZB 0
+ZA 0
+ZR 0
+Z8 0
+TC 3
+ZS 0
+Z9 3
+SN 0038-0644
+EI 1097-024X
+DA 2023-11-01
+UT WOS:001085546700001
+ER
+
+PT C
+AU Ntentos, Evangelos
+   Zdun, Uwe
+   Plakidas, Konstantinos
+   Meixner, Sebastian
+   Geiger, Sebastian
+BE Kafeza, E
+   Benatallah, B
+   Martinelli, F
+   Hacid, H
+   Bouguettaya, A
+   Motahari, H
+TI Metrics for Assessing Architecture Conformance to Microservice
+   Architecture Patterns and Practices
+SO SERVICE-ORIENTED COMPUTING (ICSOC 2020)
+SE Lecture Notes in Computer Science
+VL 12571
+BP 580
+EP 596
+DI 10.1007/978-3-030-65310-1_42
+DT Proceedings Paper
+PD 2020
+PY 2020
+AB Many contemporary service-based systems follow the microservice
+   approach, particularly in DevOps or continuous delivery contexts. They
+   share a set of important tenets such as independent development and
+   deployment, high releasability, polyglot technology support, and loose
+   coupling. A number of best practices for microservice architectures have
+   been codified as patterns, which embody those tenets. However, no
+   real-world microservices system can support all patterns and practices
+   well, but rather architectural decisions making trade-offs among them
+   are needed. Conformance to the patterns and practices selected in such
+   decisions is hard to ensure and assess automatically, especially in
+   large-scale, complex, and evolving systems. In this work, we propose a
+   model-based approach based on generic, technology-independent metrics,
+   tied to typical architectural design decisions in the microservice
+   domain. With this approach we can measure conformance to the patterns
+   and related tenets. We demonstrate and assess the validity and
+   appropriateness of these metrics in performing an assessment of a
+   system's conformance to patterns through statistical methods.
+CT 18th International Conference on Service-Oriented Computing (ICSOC)
+CY DEC 14-17, 2020
+CL ELECTR NETWORK
+RI Zdun, Uwe/AFR-2161-2022; Geiger, Sebastian/D-4460-2013
+ZB 0
+ZA 0
+Z8 0
+ZS 0
+TC 9
+ZR 0
+Z9 9
+SN 0302-9743
+EI 1611-3349
+BN 978-3-030-65310-1; 978-3-030-65309-5
+DA 2021-11-30
+UT WOS:000716943300042
+ER
+
+PT C
+AU Ntentos, Evangelos
+   Zdun, Uwe
+   Plakidas, Konstantinos
+   Meixner, Sebastian
+   Geiger, Sebastian
+BE Jansen, A
+   Malavolta, I
+   Muccini, H
+   Ozkaya, I
+   Zimmermann, O
+TI Assessing Architecture Conformance to Coupling-Related Patterns and
+   Practices in Microservices
+SO SOFTWARE ARCHITECTURE (ECSA 2020)
+SE Lecture Notes in Computer Science
+VL 12292
+BP 3
+EP 20
+DI 10.1007/978-3-030-58923-3_1
+DT Proceedings Paper
+PD 2020
+PY 2020
+AB Microservices are the go-to architectural style for building
+   applications that are polyglot, support high scalability, independent
+   development and deployment, and are rapidly adaptable to changes. Among
+   the core tenets for a successful microservice architecture is high
+   independence of the individual microservices, i.e. loose coupling. A
+   number of patterns and best practices are well-established in the
+   literature, but most actual microservice-based systems do not, as a
+   whole or in part, conform to them. Assessing this conformance manually
+   is not realistically possible for large-scale systems. This study aims
+   to provide the foundations for an automated approach for assessing
+   conformance to coupling-related patterns and practices specific for
+   microservice architectures. We propose a model-based assessment based on
+   generic, technology-independent metrics, connected to typical design
+   decisions encountered in microservice architectures. We demonstrate and
+   assess the validity and appropriateness of these metrics by performing
+   an assessment of the conformance of real-world systems to patterns
+   through statistical methods.
+CT 14th European Conference on Software Architecture (ECSA)
+CY SEP 14-18, 2020
+CL ELECTR NETWORK
+RI Geiger, Sebastian/D-4460-2013; Zdun, Uwe/AFR-2161-2022
+ZR 0
+Z8 0
+TC 10
+ZS 0
+ZA 0
+ZB 0
+Z9 10
+SN 0302-9743
+EI 1611-3349
+BN 978-3-030-58923-3; 978-3-030-58922-6
+DA 2021-10-17
+UT WOS:000698737200001
+ER
+
+PT C
+AU Lima, Bruno
+BE Leavens, GT
+   Garcia, A
+   Pasareanu, CS
+TI Automated Scenario-Based Integration Testing of Distributed Systems
+SO ESEC/FSE'18: PROCEEDINGS OF THE 2018 26TH ACM JOINT MEETING ON EUROPEAN
+   SOFTWARE ENGINEERING CONFERENCE AND SYMPOSIUM ON THE FOUNDATIONS OF
+   SOFTWARE ENGINEERING
+BP 956
+EP 958
+DI 10.1145/3236024.3275431
+DT Proceedings Paper
+PD 2018
+PY 2018
+AB In a growing number of domains, the provisioning of end-to-end services
+   to the users depends on the proper interoperation of multiple systems,
+   forming a new distributed system, often subject to timing constraints.
+   To ensure interoperability and integrity, it is important to conduct
+   integration tests that verify the interactions with the environment and
+   between the system components in key scenarios. To tackle test
+   automation challenges, we propose algorithms for decentralized
+   conformance checking and test input generation, and for checking and
+   enforcing the conditions (local observability and controllability) that
+   allow decentralized test execution.
+CT 26th ACM Joint Meeting on European Software Engineering Conference
+   (ESEC) / Symposium on the Foundations of Software Engineering (FSE)
+CY NOV 04-09, 2018
+CL Lake Buena Vista, FL
+SP Assoc Comp Machinery; Assoc Comp Machinery Special Interest Grp Software
+   Engn
+RI Lima, Bruno/ABD-4128-2021; Lima, Bruno/M-4543-2013
+OI Lima, Bruno/0000-0003-2572-047X
+ZB 0
+Z8 0
+ZR 0
+ZA 0
+ZS 0
+TC 1
+Z9 1
+BN 978-1-4503-5573-5
+DA 2019-03-22
+UT WOS:000460371900114
+ER
+
+PT C
+AU MUCKELBAUER, PA
+   RUSSO, VF
+GP USENIX ASSOC
+TI Lingua Franca: An IDL for structural subtyping distributed object
+   systems
+SO PROCEEDINGS OF THE USENIX CONFERENCE ON OBJECT-ORIENTED TECHNOLOGIES
+   (COOTS)
+BP 117
+EP 133
+DT Proceedings Paper
+PD 1995
+PY 1995
+CT USENIX Conference on Object-Oriented Technologies (COOTS)
+CY JUN 26-29, 1995
+CL MONTEREY, CA
+SP USENIX Assoc
+ZB 0
+Z8 0
+ZS 0
+ZR 0
+ZA 0
+TC 2
+Z9 2
+BN 1-880446-71-5
+DA 1995-01-01
+UT WOS:A1995BD67G00009
+ER
+
+PT B
+AU Anderson, Reid
+Z2  
+TI Evaluating Distributed Software Design Conformance Through Trace
+   Comparison
+DT Dissertation/Thesis
+PD Jan 01 2024
+PY 2024
+ZA 0
+ZB 0
+ZR 0
+TC 0
+ZS 0
+Z8 0
+Z9 0
+BN 9798382809311
+UT PQDT:89238007
+ER
+
+PT J
+AU Yang, QZ
+   Xu, XJ
+TI Design knowledge modeling and software implementation for building code
+   compliance checking
+SO BUILDING AND ENVIRONMENT
+VL 39
+IS 6
+BP 689
+EP 698
+DI 10.1016/j.buildenv.2003.12.004
+DT Article
+PD JUN 2004
+PY 2004
+AB Design knowledge formalization and design information modeling are
+   critical issues in the development of building design support systems
+   such as automated building code checking systems. This paper presents an
+   object-based building modeling approach and its J2EE (Java 2 Platform,
+   Enterprise Edition) implementation in a distributed system to facilitate
+   the automated online code-checking process. It examines the issues of
+   object-based representation of code provisions Industry Foundation Class
+   (IFC)-compliant object model for building designs; Java-based rule
+   inference and IFC-based geometric reasoning; and software prototype
+   implementation on the J2EE platform. Application scenarios and online
+   services of the prototype demonstrate the effectiveness of the approach
+   and the system for building design conformance checking in a distributed
+   environment. (C) 2003 Elsevier Ltd. All rights reserved.
+RI Yang, Qingzhen/N-9075-2014
+ZS 1
+ZB 0
+TC 31
+Z8 2
+ZR 0
+ZA 0
+Z9 42
+SN 0360-1323
+DA 2004-06-01
+UT WOS:000221079800009
+ER
+
+PT C
+AU Lima, Bruno
+GP IEEE
+TI Automated Scenario-Based Integration Testing of Time-Constrained
+   Distributed Systems
+SO 2019 IEEE 12TH CONFERENCE ON SOFTWARE TESTING, VALIDATION AND
+   VERIFICATION (ICST 2019)
+SE IEEE International Conference on Software Testing Verification and
+   Validation
+BP 486
+EP 488
+DI 10.1109/ICST.2019.00060
+DT Proceedings Paper
+PD 2019
+PY 2019
+AB In a growing number of domains, such as IoT for e-health and smart
+   cities, the provisioning of end-to-end services to the users depends on
+   the proper interoperation of multiple systems, forming a new distributed
+   system, often subject to timing constraints. To ensure interoperability
+   and integrity, it is important to conduct integration tests that verify
+   the interactions with the environment and between the system components
+   in key scenarios. To solve the test automation challenges, we propose
+   algorithms for decentralized conformance checking and test input
+   generation, and for checking and enforcing the conditions (local
+   observability and controllability) that allow decentralized test
+   execution. With this, we expect to improve the fault detection and
+   localization capabilities and reduce the communication overhead
+   comparatively to other model-based testing approaches. Our approach will
+   be validated using real case studies from industrial partners.
+CT 12th IEEE International Conference on Software Testing, Verification and
+   Validation (ICST)
+CY APR 22-27, 2019
+CL Xian, PEOPLES R CHINA
+SP IEEE; IEEE Comp Soc; CCF; Xian Jiaotong Univ; Xian Univ Posts &
+   Telecommunicat; Huawei; Beijing Sunwise Informat Technol Ltd; Baidu; www
+   360 cn; Netflix; TICPSH; Mooctest; Google
+RI Lima, Bruno/ABD-4128-2021; Lima, Bruno/M-4543-2013
+OI Lima, Bruno/0000-0003-2572-047X
+ZR 0
+ZB 0
+TC 6
+ZS 0
+ZA 0
+Z8 0
+Z9 6
+SN 2381-2834
+BN 978-1-7281-1736-2
+DA 2019-08-08
+UT WOS:000477739000049
+ER
+
+EF
