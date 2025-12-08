@@ -9,7 +9,7 @@ The goal of this SLR is to identify how architectural conformance checking (ACC)
 ---
 
 ## 📁 Repository Structure
-
+```
 ├── 01-protocol
 │   ├── criteria-selection.txt
 │   ├── search-string
@@ -45,7 +45,7 @@ The goal of this SLR is to identify how architectural conformance checking (ACC)
 │   ├── ...
 │   └── web_of_science.txt
 └── README.md
-
+```
 
 ---
 
