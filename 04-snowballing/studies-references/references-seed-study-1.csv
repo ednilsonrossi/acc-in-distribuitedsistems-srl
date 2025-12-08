@@ -1,0 +1,30 @@
+Origin Paper,Snowballing Type,Reference,Type,External Link
+1,Backward,"Ackermann, C., et al.: Towards behavioral reflexion models. In: Software Reliability Engineering, ISSRE 2009, pp. 175–184. IEEE, November 2009.",Article,https://doi.org/10.1109/ISSRE.2009.27
+1,Backward,"Alexander, C., et al.: A Pattern Language: Towns, Buildings, Construction. Oxford University Press, Oxford (1977).",Book,
+1,Backward,"Breitenbücher, U.: Eine musterbasierte Methode zur Automatisierung des Anwendungsmanagements. Dissertation, Universität Stuttgart (2016).",Thesys,https://core.ac.uk/download/pdf/147555695.pdf
+1,Backward,EsperTech: Esper (2019). http://www.espertech.com/esper/,Gray Literature,http://www.espertech.com/esper/
+1,Backward,"Fahland, D., Gierds, C.: Analyzing and completing middleware designs for enterprise integration using coloured Petri nets. In: CAiSE 2013. LNCS 7908, Springer. https://doi.org/10.1007/978-3-642-38709-8_26",Article,https://doi.org/10.1007/978-3-642-38709-8_26
+1,Backward,"Falkenthal, M., et al.: From pattern languages to solution implementations. In: PATTERNS 2014, Xpert Publishing Services.",Article,https://www.iaas.uni-stuttgart.de/publications/INPROC-2014-37-From-Pattern-Languages-to-Solution-Implementations.pdf
+1,Backward,"Fehling, C., et al.: Cloud Computing Patterns. Springer, 2014. https://doi.org/10.1007/978-3-7091-1568-8",Book,https://doi.org/10.1007/978-3-7091-1568-8
+1,Backward,Hackernoon: Designing a microservices architecture for failure. https://hackernoon.com/designing-a-microservices-architecture-for-failure-a57f34ded646,Gray Literature,https://hackernoon.com/designing-a-microservices-architecture-for-failure-a57f34ded646
+1,Backward,"Harrison, N., et al.: Using patterns to capture architectural decisions. IEEE Software, 24(4), 38–45 (2007).",Article,https://doi.org/10.1109/MS.2007.124
+1,Backward,"Kiczales, G., et al.: Aspect-oriented programming. In: ECOOP 1997. LNCS 1241, Springer. https://doi.org/10.1007/BFb0053381",Article,https://doi.org/10.1007/BFb0053381
+1,Backward,"Kruchten, P.: Architectural Blueprints – The “4+1” View Model of Software Architecture. IEEE Software (1995).",Unidentified,https://dl.acm.org/doi/abs/10.1145/216591.216611
+1,Backward,"Mulo, E., et al.: Using a DSL for compliance monitoring. In: SCC 2010.",Unidentified,
+1,Backward,"Nygard, M.: Release It!. Pragmatic Bookshelf, 2007.",Unidentified,
+1,Backward,"Pautasso, C., et al.: Why is the web loosely coupled?. In: WWW 2009.",Article,https://dl.acm.org/doi/abs/10.1145/1526709.1526832?casa_token=K3diLNelRSoAAAAA:ayslQNCuHj1t-HkcFRePISxmRMyWLJm7qAFy7NWx8exmzNOj0ZnH_ReE-xjlOgdowFBMc5e08T1fbgk
+1,Backward,"Richards, M.: Microservices vs. SOA. O’Reilly, 2015.",Book,
+1,Backward,"Zdun, U., et al.: Ensuring architecture conformance to microservice patterns. In: ICSOC 2017. LNCS 10601. https://doi.org/10.1007/978-3-319-69035-3_29",Article,https://doi.org/10.1007/978-3-319-69035-3_29
+1,Backward,"Saatkamp, K., et al.: Detecting problems in restructured deployment models. In: SICS 2019. https://doi.org/10.1007/s00450-019-00397-7",Article,https://doi.org/10.1007/s00450-019-00397-7
+1,Backward,"Stocker, M., et al.: Interface quality patterns. In: EuroPLoP 2018.",Article,https://dl.acm.org/doi/abs/10.1145/3282308.3282319?casa_token=U4q2hD4aeo0AAAAA:ef2_44iMsHG2gOAL9gaob11G-cxqGsTbaQAPrxWb8GJzwqgKkYxdZp1BgbQdO8ZbFg5DRF-MBaFd5gs
+1,Backward,"Wendehals, L., Orso, A.: Recognizing behavioral patterns at runtime using finite automata. In: DSN Workshop 2006.",Article,https://dl.acm.org/doi/abs/10.1145/1138912.1138920?casa_token=4hoeW6V4pRsAAAAA:rD74UNJN92brEKPPRN5CIlejz-hIW1T-mtNl48H_9EazSFDZcTrbmG_F_LT_hIfnlHutOMpFPU9MS-8
+1,Backward,"Zdun, U., Navarro, E., Leymann, F.: Architecture conformance to microservice decomposition patterns. In: ICSOC 2017. https://doi.org/10.1007/978-3-319-69035-3_29",Article,https://doi.org/10.1007/978-3-319-69035-3_29
+1,Backward,"Zimmermann, O., et al.: Architectural decisions in model-driven SOA construction. In: OOPSLA 2006 Workshop.",Article,https://soadecisions.org/download/SOAD-PositioningPaperv10.pdf
+1,Backward,"Zimmermann, O., et al.: Reusable architectural decision models. In: QoSA 2007. LNCS 4880. Springer. https://doi.org/10.1007/978-3-540-77619-2_2",Article,https://doi.org/10.1007/978-3-540-77619-2_2
+1,Backward,"Zimmermann, O., et al.: Combining pattern languages and reusable decision models. In: WICSA 2008.",Article,https://doi.org/10.1109/WICSA.2008.19
+1,Forward,"PUFAHL, Luise; REHSE, Jana-Rebecca. Conformance checking with regulations-a research agenda. In: CEUR Workshop Proceedings. RWTH Aachen, 2021. p. 24-29.",Article,https://madoc.bib.uni-mannheim.de/63387/1/paper4.pdf
+1,Forward,"CALABRÒ, Antonello et al. CONCERN: A model-based monitoring infrastructure. Internet of Things, v. 31, p. 101557, 2025.",Article,https://doi.org/10.1016/j.iot.2025.101557
+1,Forward,"HALLÉ, Sylvain. Testing Stream Programs from Pre/Post-models. SN Computer Science, v. 6, n. 4, p. 354, 2025.",Article,https://doi.org/10.1007/s42979-025-03824-6
+1,Forward,"FALAZI, Ghareeb et al. Compliance Management of IaC-Based Cloud Deployments During Runtime. In: Proceedings of the IEEE/ACM 16th International Conference on Utility and Cloud Computing. 2023. p. 1-11.",Article,https://doi.org/10.1145/3603166.3632135
+1,Forward,"YUSSUPOV, Vladimir. Architectural principles and decision model for Function-as-a-Service. 2024.",Article,http://dx.doi.org/10.18419/opus-14257
+1,Forward,"SAN MARTÍN SANTIBÁÑEZ, Daniel Gustavo; CAMARGO, Valter; ANGULO, Guisella. Architecture Conformance Checking for Self-Adaptive Systems. Available at SSRN 5174803.",Article,https://dx.doi.org/10.2139/ssrn.5174803

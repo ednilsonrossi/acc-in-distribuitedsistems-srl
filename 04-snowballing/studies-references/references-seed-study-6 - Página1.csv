@@ -1,0 +1,25 @@
+Origin Paper,Snowballing Type,Reference,Type,External Link
+6,Backward,"Artac, M., et al. (2017). Devops: Introducing infrastructure-as-code. ICSE-C, IEEE.",Article,https://doi.org/10.1109/ICSE-C.2017.162
+6,Backward,"van der Bent, E., et al. (2018). How good is your puppet? An empirically defined and validated quality model for puppet. SANER. https://doi.org/10.1109/SANER.2018.8330206",Article,https://doi.org/10.1109/SANER.2018.8330206
+6,Backward,"Corbin, J., & Strauss, A.L. (1990). Grounded theory research: Procedures, canons, and evaluative criteria. Qualitative Sociology, 13(1), 3–21.",Article,https://doi.org/10.1007/BF00988593
+6,Backward,"Dalla Palma, S., et al. (2020). Toward a catalog of software quality metrics for infrastructure code. Journal of Systems and Software, 170, 110726.",Article,https://doi.org/10.1016/j.jss.2020.110726
+6,Backward,"Dalla Palma, S., et al. (2020). Ansiblemetrics: A python library for measuring infrastructure-as-code blueprints in ansible. SoftwareX, 12, 100633.",Article,https://doi.org/10.1016/j.softx.2020.100633
+6,Backward,"Fischer, M.P., et al. (2017). Towards an approach for automatically checking compliance rules in deployment models. SECURWARE.",Article,https://www.iaas.uni-stuttgart.de/publications/INPROC-2017-47-Towards-an-Approach-for-Automatically-Checking-Compliance-Rules-in-Deployment-Models.pdf
+6,Backward,"Humble, J., & Farley, D. (2010). Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation. Addison-Wesley.",Book,
+6,Backward,"Krieger, C., et al. (2018). An Approach to Automatically Check the Compliance of Declarative Deployment Models. SummerSoC.",Article,https://www.iaas.uni-stuttgart.de/publications/INPROC-2018-42-An-Approach-to-Automatically-Check-the-Compliance-of-Declarative-Deployment-Models.pdf
+6,Backward,"Kumara, I., et al. (2021). The do’s and don’ts of infrastructure code: A systematic gray literature review. Information and Software Technology, 137, 106593.",Article,https://doi.org/10.1016/j.infsof.2021.106593
+6,Backward,"Kumara, I., et al. (2020). Towards semantic detection of smells in cloud infrastructure code. WIMS 2020.",Article,https://doi.org/10.1145/3405962.3405979
+6,Backward,"Morris, K. (2020). Infrastructure as Code: Dynamic Systems for the Cloud, vol. 2. O’Reilly.",Book,
+6,Backward,"Ntentos, E., et al. (2021). Detector-based component model abstraction for microservice-based systems. Computing, 103, 2521–2551.",Article,https://doi.org/10.1007/s00607-021-01002-z
+6,Backward,"Nygard, M. (2007). Release It! Design and Deploy Production-Ready Software. Pragmatic Bookshelf.",Book,
+6,Backward,"Passos, L., et al. (2010). Static architecture-conformance checking: An illustrative overview. IEEE Software, 27(5), 82–89.",Article,https://doi.org/10.1109/MS.2009.117
+6,Backward,"Richardson, C. (2017). A pattern language for microservices. http://microservices.io/patterns/index.html",Book,https://microservices.io/patterns/index.html
+6,Backward,"Schwarz, J., et al. (2018). Code smells in infrastructure as code. QUATIC. https://doi.org/10.1109/QUATIC.2018.00040",Article,https://doi.org/10.1109/QUATIC.2018.00040
+6,Backward,"Sharma, T., et al. (2016). Does your configuration code smell? MSR 2016.",Article,https://doi.org/10.1145/2901739.2901761
+6,Backward,"Sotiropoulos, T., et al. (2020). Practical fault detection in puppet programs. ICSE 2020.",Article,https://doi.org/10.1145/3377811.3380384
+6,Backward,"Zdun, U., et al. (2017). Ensuring and assessing architecture conformance to microservice decomposition patterns. In: Service-Oriented Computing, Springer.",Article,https://doi.org/10.1007/978-3-319-69035-3_29
+6,Forward,"SOLIMAN, Mohamed et al. Mining software repositories for software architecture–A systematic mapping study. Information and Software Technology, p. 107677, 2025.",Article,https://doi.org/10.1016/j.infsof.2025.107677
+6,Forward,"NTENTOS, Evangelos et al. Detecting and Resolving Coupling-Related Infrastructure as Code Based Architecture Smells in Microservice Deployments. In: 2023 IEEE 16th International Conference on Cloud Computing (CLOUD). IEEE, 2023. p. 201-211.",Article,https://doi.org/10.1109/CLOUD60044.2023.00031
+6,Forward,"BISWAS, Priom et al. Continuous evaluation of consistency in software architecture models. In: European Conference on Software Architecture. Cham: Springer Nature Switzerland, 2023. p. 141-149.",Article,https://doi.org/10.1007/978-3-031-42592-9_10
+6,Forward,"OPDEBEECK, Ruben. Static Analysis for Quality Assurance of Ansible Infrastructure-as-Code Artefacts. 2024. Tese de Doutorado. National and Kapodistrian University of Athens, Greece.",Thesys,https://cris.vub.be/ws/portalfiles/portal/120517258/Ruben_Opdebeeck_PhD_Thesis.pdf
+6,Forward,"NTENTOS, Evangelos. Supporting Architecture Evolution in Microservice-Based Systems and Infrastructure-as-Code Based Deployments. 2023.",Thesys,https://phaidra.univie.ac.at/detail/o:1795105.pdf

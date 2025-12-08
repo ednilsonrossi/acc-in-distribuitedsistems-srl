@@ -1,0 +1,53 @@
+Origin Paper,Snowballing Type,Reference,Type,External Link
+12,Backward,"Jamshidi P., Pahl C., Mendonça N.C., Lewis J., Tilkov S. Microservices: The journey so far and challenges ahead. IEEE Softw. 2018;35(3):24-35.",Article,https://doi.org/10.1109/MS.2018.2141039
+12,Backward,Evans E. Domain-driven design: Tackling complexity in the heart of software. Addison-Wesley Professional; 2004.,Book,
+12,Backward,Vernon V. Implementing domain-driven design. Addison-Wesley; 2013.,Book,
+12,Backward,"Giorgi F., Paulisch F. Transition towards continuous delivery in the healthcare domain. Proc. 41st IEEE/ACM ICSE: SEIP. IEEE; 2019:253-254.",Article,https://doi.org/10.1109/ICSE-SEIP.2019.00035
+12,Backward,"Zhang H., Li S., Jia Z., Zhong C., Zhang C. Microservice architecture in reality: An industrial inquiry. Proc. 16th Int. Conf. on Software Architecture. IEEE; 2019:51-60.",Article,https://doi.org/10.1109/ICSA.2019.00014
+12,Backward,"Cabrera E., Cárdenas P., Cedillo P., Pesántez-Cabrera P. Towards a methodology for creating IoT applications based on microservices. Proc. 17th IEEE Int. Conf. on Services Computing. IEEE; 2020:472-474.",Article,https://doi.org/10.1109/SCC49832.2020.00072
+12,Backward,"Zhong C., Huang H., Zhang H., Li S. Impacts, causes, and solutions of architectural smells in microservices: An industrial investigation. Softw Pract Expe. 2022;52(12):2574-2597.",Article,https://doi.org/10.1002/spe.3138
+12,Backward,"Wohlrab R., Eliasson U., Pelliccione P., Heldal R. Improving the consistency and usefulness of architecture descriptions: Guidelines for architects. Proc. IEEE Int. Conf. on Software Architecture; 2019:151-160.",Article,https://doi.org/10.1109/ICSA.2019.00024
+12,Backward,"Li R., Liang P., Soliman M., Avgeriou P. Understanding software architecture erosion: A systematic mapping study. J Softw Evolut Process. 2022;34(3):e2423.",Article,https://doi.org/10.1002/smr.2423
+12,Backward,"Passos L., Terra R., Valente M.T., Diniz R., Mendonça N. Static architecture-conformance checking: An illustrative overview. IEEE Softw. 2009;27(5):82-89.",Article,https://doi.org/10.1109/MS.2009.117
+12,Backward,"Knodel J., Popescu D. A comparison of static architecture compliance checking approaches. WICSA’07. IEEE; 2007.",Article,https://doi.org/10.1109/WICSA.2007.1
+12,Backward,"Said W., Quante J., Koschke R. Reflexion models for state machine extraction and verification. Proc. IEEE ICSME; 2018:149-159.",Article,https://doi.org/10.1109/ICSME.2018.00025
+12,Backward,"Landi A.D.S., Martín D.S., Santos B.M., Cunha W.S., Durelli R.S., Camargo V.V. Architectural conformance checking for KDM-represented systems. J Syst Softw. 2022;183:111116.",Article,https://doi.org/10.1016/j.jss.2021.111116
+12,Backward,Jasser S. Enforcing architectural security decisions. Proc. IEEE ICSA; 2020:35-45.,Article,https://doi.org/10.1109/ICSA47634.2020.00012
+12,Backward,"Paz A., El Boussaidi G., Mili H. CHECSDM: A method for ensuring consistency in heterogeneous safety-critical system design. IEEE Trans Softw Eng. 2020;47(12):2713-2739.",Article,https://doi.org/10.1109/TSE.2020.2966994
+12,Backward,Evans E. Domain-Driven Design Reference: Definitions and Pattern Summaries. Dog Ear Publishing; 2014.,Book,
+12,Backward,"Ton That M.T., Sadou S., Oquendo F., Fleurquin R. Preserving architectural decisions through architectural patterns. Autom Softw Eng. 2016;23(3):427-467.",Article,https://doi.org/10.1007/s10515-014-0172-0
+12,Backward,"Murphy G.C., Notkin D., Sullivan K. Software reflexion models: Bridging the gap between source and high-level models. Proc. 3rd ACM SIGSOFT FSE. ACM; 1995:18-28.",Article,https://dl.acm.org/doi/pdf/10.1145/222124.222136
+12,Backward,Lotz G. A domain model of a clinical reading center—design and implementation. Proc. 32nd Annual Int. Conf. of the IEEE Eng. in Med. and Biol. Soc.; 2010:4530-4533.,Article,https://doi.org/10.1109/IEMBS.2010.5626032
+12,Backward,"Rademacher F., Sachweh S., Zündorf A. Towards a UML profile for domain-driven design of microservice architectures. Proc. 15th Int. Conf. on SEFM. Springer; 2017:230-245.",Article,https://doi.org/10.1007/978-3-319-74781-1_17
+12,Backward,"Rademacher F., Sachweh S., Zündorf A. Deriving microservice code from underspecified domain models. Proc. 46th Euromicro Conf. on SEAA. IEEE; 2020:229-236.",Article,https://doi.org/10.1109/SEAA51224.2020.00047
+12,Backward,Peressotti M. Model-driven generation of microservice interfaces. Proc. 17th Federated Conf. on Distributed Comp. Techniques. Springer; 2022:223.,Article,https://doi.org/10.1007/978-3-031-08143-9_13
+12,Backward,"Schneider M., et al. Microservice development based on tool-supported domain modeling. 5th Int. Conf. on Advances and Trends in SE. IEEE; 2019.",Article,https://www.academia.edu/download/87953670/Microservice_Development_Based_on_Tool-Supported_Domain_Modeling.pdf
+12,Backward,"Kapferer S., Zimmermann O. Domain-driven architecture modeling and rapid prototyping with context mapper. MODELSWARD. Springer; 2020:250-272.",Article,https://doi.org/10.1007/978-3-030-67445-8_11
+12,Backward,"Kapferer S., Zimmermann O. Domain-driven service design. Summer School on Service-Oriented Computing. Springer; 2020:189-208.",Article,https://doi.org/10.1007/978-3-030-64846-6_11
+12,Backward,"Eysholdt M., Behrens H. Xtext: Implement your language faster. Proc. 10th ACM Int. Conf. on OOPSLA Companion. ACM; 2010:307-309.",Article,https://doi.org/10.1145/1869542.1869625
+12,Backward,"Le D.M., Dang D.-H., Nguyen V.-H. Generative software module development. Inf Softw Technol. 2020;120:106239.",Article,https://doi.org/10.1016/j.infsof.2019.106239
+12,Backward,"Li Y., Tan T., Xue J. Understanding and analyzing java reflection. ACM Trans Softw Eng Methodol. 2019;28(2):1-50.",Article,https://doi.org/10.1145/3295739
+12,Backward,"Ali N., Baker S., O’Crowley R., Herold S., Buckley J. Architecture consistency: State of the practice. Empir Softw Eng. 2018;23(1):224-258.",Article,https://doi.org/10.1007/s10664-017-9515-3
+12,Backward,"Mendoza C., Bocanegra J., Garcés K., Casallas R. Architecture violations detection and visualization. Softw Pract Expe. 2021;51(8):1822-1845.",Article,https://doi.org/10.1002/spe.3004
+12,Backward,"Uzun B., Tekinerdogan B. Architecture conformance analysis using model-based testing. Softw Pract Expe. 2019;49(3):423-448.",Article,https://doi.org/10.1002/spe.2667
+12,Backward,"Lu H., Yue T., Ali S., Zhang L. Model-based incremental conformance checking. Inf Softw Technol. 2016;72:68-89.",Article,https://doi.org/10.1016/j.infsof.2015.12.004
+12,Backward,"Uludağ Ö., Hauder M., Kleehaus M., Schimpfle C., Matthes F. Supporting large-scale agile development. Proc. Int. Conf. on Agile SE. Springer; 2018:232-247.",Article,https://doi.org/10.1007/s10270-022-01015-y
+12,Backward,"Wizenty P.N., Rademacher F., et al. Design of a remote care app. Proc. Int. Conf. on Software Tech. Springer; 2018:549-557.",Article,https://doi.org/10.1007/978-3-030-04771-9_41
+12,Backward,"Hippchen B., Giessler P., et al. Designing microservice-based apps using DDD. Int J Adv Softw. 2017;10(3&4):432-445.",Article,https://personales.upv.es/thinkmind/dl/journals/soft/soft_v10_n34_2017/soft_v10_n34_2017_22.pdf
+12,Backward,"Landre E., Wesenberg H., Olmheim J. Agile enterprise development using DDD and test first. Proc. 22nd ACM SIGPLAN Conf. OOPSLA Companion; 2007:983-993.",Article,https://doi.org/10.1145/1297846.1297967
+12,Backward,"Fuentes-Fernández L., Vallecillo-Moreno A. An introduction to UML profiles. UML Model Eng. 2004;2(6-13):72.",Article,https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=a41c7070f2c8350ce670e8a322073955cadfb7b3
+12,Backward,"Gosling J., Joy B., Steele G.L. Jr., Bracha G., Buckley A. The Java Language Specification. 7th ed. Addison-Wesley; 2013.",Book,
+12,Backward,"Hejlsberg A., Torgersen M., Wiltamuth S., Golde P. The C# programming language. Pearson; 2008.",Book,
+12,Backward,"Bruneliere H., Cabot J., Dupé G., Madiot F. Modisco: A model driven reverse engineering framework. Inf Softw Technol. 2014;56(8):1012-1032.",Article,https://doi.org/10.1016/j.infsof.2014.04.007
+12,Backward,"Gérard S., Dumoulin C., Tessier P., Selic B. Papyrus: A UML2 tool. Proc. Dagstuhl Conf. on MB Embedded Systems. ACM; 2007:361-368.",Article,https://doi.org/10.1007/978-3-642-16277-0_19
+12,Backward,Roques A. PlantUML: Tool for UML diagrams. 2015.,Unidentified,
+12,Backward,"Sjøberg D.I., Anda B., Arisholm E., et al. Conducting realistic experiments. Proc. 1st Int. Symp. on Empirical SE. IEEE; 2002:17-26.",Article,https://doi.org/10.1109/ISESE.2002.1166921
+12,Backward,Yin R.K. The case study as a serious research strategy. Knowledge. 1981;3(1):97-114.,Article,https://doi.org/10.1177/107554708100300106
+12,Backward,Sasaki Y. The truth of the F-measure. Teach Tutor Mater. 2007;1(5):1-5.,Article,https://nicolasshu.com/assets/pdf/Sasaki_2007_The%20Truth%20of%20the%20F-measure.pdf
+12,Backward,"Estañol M., Muñoz-Gama J., Carmona J., Teniente E. Conformance checking in UML artifact-centric business process models. Softw Syst Model. 2019;18(4):2531-2555.",Article,https://doi.org/10.1007/s10270-018-0681-6
+12,Backward,"Perry D.E., Porter A.A., Votta L.G. Empirical studies of software engineering: A roadmap. Proc. Future of Software Eng. ACM; 2000:345-355.",Article,https://dl.acm.org/doi/pdf/10.1145/336512.336586
+12,Forward,"SUN, Chang-Ai et al. Detecting inconsistencies in microservice-based systems: An annotation-assisted scenario-oriented approach. IEEE Transactions on Services Computing, 2024.",Article,https://doi.org/10.1109/TSC.2024.3399652
+12,Forward,"CAO, Clinton et al. Catma: Conformance analysis tool for microservice applications. In: Proceedings of the 2024 IEEE/ACM 46th International Conference on Software Engineering: Companion Proceedings. 2024. p. 59-63.",Article,https://doi.org/10.1145/3639478.3640022
+12,Forward,"ZHANG, Liwen et al. Efficient Consistency Check Based on Perceived Initial Deviation. Electronics, v. 13, n. 23, p. 4669, 2024.",Article,https://doi.org/10.3390/electronics13234669
+12,Forward,"SCHNEIDER, Simon et al. In Specs we Trust? Conformance-Analysis of Implementation to Specifications in Node-RED and Associated Security",Article,https://doi.org/10.48550/arXiv.2502.09117
+12,Forward,"XU, Minxian et al. Special issue on efficient management of microservice‐based systems and applications. Software: Practice and Experience, v. 54, n. 4, p. 543-545, 2024.",Article,https://doi.org/10.1002/spe.3298

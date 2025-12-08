@@ -1,0 +1,3 @@
+(distributed system OR microservice OR "asynchronous communication" OR "message-based" OR "publish/subscribe")
+AND
+(architecture conformance OR architecture compliance OR conformance checking OR architectural test)

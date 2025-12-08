@@ -1,0 +1,401 @@
+Carimbo de data/hora,ID,Title,Authors,Publication type,Publication venue,Publication year,Distributed system type,Planned architecture definition,Planned architecture evolution,List of architectural rules,Rules and decisions definition,Implemented architecture recovery,Current architecture representation,Architecture Conformance Checking,ACC technologies,Architectural violations,Challenges
+20/08/2025 11:35:05,S1,Ensuring and Assessing Architecture Conformance to Microservice Decomposition Patterns,"Uwe Zdun;
+Elena Navarro;
+Frank Leymann",Conference,International Conference on Service-Oriented Computing (ICSOC),2017,Microservices,N/A,N/A,"- All components are independently deployable (CAID);
+- No Shared non-external component dependencies (NSCD);","The architectural rules proposed in the study are derived from established architectural design patterns. Thus, no explicit new rules are defined; rather, the focus is on verifying the application of best practices in system development, particularly in the process of decomposing the application into microservices. The principles emphasized by the study are deployment independence and the absence of shared dependencies.","In the study, the authors manually model the system using a tool implemented as a plugin for the Eclipse IDE.",The representation of the current architecture is carried out through an adaptation of the UML 2 component diagram. Components and stereotypes are used to map the system’s microservices.,"Architectural conformance checking consists of verifying whether the system decomposition into microservices complies with best practices of independent deployability and non-sharing of internal dependencies.
+
+For the principle of independent deployability, the constraint CAID (All components are independently deployable) is defined, which yields a boolean result.
+
+For the principle of non-sharing of internal dependencies, the following constraints are proposed:
+
+NSCD (No shared non-external components dependencies): indicates whether or not dependencies are shared;
+
+NSCD-F: excludes façade components, such as API Gateways;
+
+NSCD-C: excludes loosely coupled components, such as message queue services;
+
+NSCD-FC: combines both exclusions.
+
+In all cases, the constraints produce boolean results.
+
+Furthermore, for each principle, specific metrics are suggested to enable a quantitative evaluation:
+
+CAID: Ratio of components violating independent deployability to non-external components (RVID) and Ratio of independently deployable component clusters to non-external components (RIDC);
+
+NSCD: Ratio of sharing non-external components to non-external components (RSIC), Ratio of shared non-external components to non-external components (RSCC), and Ratio of shared dependencies of non-external components to possible dependencies (RSDP).
+
+Thus, the proposed approach provides objective metrics to support architects in analyzing whether the decomposition follows the intended best practices and principles.","Although the system modeling is performed manually, a plugin was developed in the Eclipse IDE to support this task. In addition, the plugin analyzes the dependency relationships between components statistically, using the R language.","Violations of the planned architecture are not reported; instead, the violations concern the principles of deployment independence and non-sharing of internal dependencies. These violations are represented by the results of the analysis of the constraints and metrics. A metric value close to 1 indicates that the system is in compliance with the evaluated principle, whereas a value close to 0 indicates a violation of the corresponding principle.","The authors point out that the modeling proposed in the study provides few additional details, as it aims at automation. However, they suggest as a future research direction the investigation of more detailed modeling approaches that may lead to more accurate metrics."
+21/08/2025 09:58:01,S2,Evaluation of Microservice Architectures: A Metric and Tool-Based Approach,"- Thomas Engel
+- Melanie Langermeier
+- Bernhard Bauer
+- Alexander Hofmann",Conference,International Conference on Advanced Information Systems Engineering (CAiSE),2018,IoT,N/A,N/A,"- Small size of microservice
+- One microservice - one task
+- Scalabitily
+- Loose coupling and high cohesion
+- Domain0driven design
+- Manageability/Clarity of the system
+- Low network complexity
+- Independence
+- No cycle dependencies
+- Performance","Rules were derived from literature and expert interviews in five microservice projects. Architectural decisions are formalized as principles, and each principle is linked to metrics for evaluation. Documentation and artifacts include communication logs, derived metrics, and reconstructed architectural models.","The implemented architecture is recovered using a reverse engineering approach based on communication data (synchronous and asynchronous logs).
+- OpenTracing API is used for synchronous calls.
+- RabbitMQ Firehose Tracer is used for asynchronous messages.
+- This avoids dependency on source code and ensures technology independence","The current architecture is represented as a dependency graph:
+- Nodes = microservices
+- Edges = synchronous/asynchronous dependencies
+- Visualization includes clustering, neighborhood highlighting, and color coding based on metric results.","The ACC process involves:
+- Data collection from communication logs.
+- Reconstruction of the dependency model.
+- Execution of metrics based on principles.
+- Visualization of results in an interactive dashboard (green/yellow/red for violations).
+- Discussion with architects to validate results","Technologies and tools used:
+- MAAT (Microservice Architecture Analysis Tool) – implemented by the authors.
+- OpenTracing API (e.g., Spring Cloud Sleuth, Brave).
+- RabbitMQ Firehose Tracer for asynchronous data.
+- Interactive visualization dashboards + internal database","Violations are identified through metric results:
+- Many interfaces → violation of P1 (small size).
+- High dependencies → violation of P4 (loose coupling).
+- Cyclic dependencies → violation of P9.
+- Long synchronous chains or large asynchronous messages → violation of P10 (performance).","Reported challenges include:
+- Context and granularity definition of microservices.
+- Lack of refactoring support across multiple MS.
+- Non-local changes (one MS change affects others).
+- Cyclic dependencies complicating deployment.
+- Losing system overview in large, distributed projects.
+- Monitoring, logging, consistency, and testing difficulties in distributed environments"
+25/08/2025 11:08:16,S3,Monitoring Behavioral Compliance with Architectural Patterns Based on Complex Event Processing,"- Christoph Krieger
+- Uwe Breitenbücher
+- Michael Falkenthal
+- Frank Leymann
+- Vladimir Yussupov
+- Uwe Zdun",Conference,European Conference on Service-Oriented and Cloud Computing (ESOCC),2020,Cloud Computing,"The study does not provide a representation of the system’s architecture but rather of the Architectural Design Decisions (ADDs), which define the architectural rules to be followed during development.",N/A,"- Rate Limiting – restrict requests per client.
+- Circuit Breaker – trip after a threshold of failures.
+- Watchdog – replace failed instances .","Rules and decisions are derived from architectural patterns and represented as PCRs (Pattern Compliance Rules) written in EPL (Event Processing Language), maintained in a PCR repository, supported by instrumentation templates and ADD documentation .","The implemented architecture is recovered through runtime monitoring of events emitted by instrumented components (HTTP requests, heartbeats, service responses), processed by a Complex Event Processing (CEP) engine .","Represented indirectly through event streams and applied PCRs in the CEP engine. No traditional diagrams are used; instead, behavioral event patterns model the architecture.","Process:
+- Select relevant patterns.
+- Choose/adapt PCRs.
+- Instrument the application.
+- Configure compliance monitor.
+- Detect real-time violations .","- Esper CEP Engine (EPL)
+- RabbitMQ (messaging)
+- AspectJ (instrumentation without code changes)
+- Docker/Docker Swarm (deployment)","Detected when runtime behavior deviates from intended patterns:
+- Exceeding request limits (Rate Limiting).
+- Continuous failures without circuit opening (Circuit Breaker).
+- Failed instances not replaced (Watchdog).
+
+The detection of violations is carried out through the monitoring of runtime data, collected and processed using EPL. For each pattern, a specific query was defined to identify violations.","- Difficulty translating patterns into EPL.
+- Requires experts in event languages.
+- Risk of architectural drift due to manual reconfiguration.
+- Not all patterns can be adequately formalized in event rules ."
+26/08/2025 09:15:25,S4,Assessing Architecture Conformance to Coupling-Related Patterns and Practices in Microservices,"- Evangelos Ntentos
+- Uwe Zdun
+- Konstantinos Plakidas
+- Sebastian Meixner
+- Sebastian Geiger",Conference,European Conference on Software Architecture (ECSA),2020,Microservices,"The study does not provide a representation of the planned architecture; instead, it considers patterns and best practices related to coupling in microservices. These aspects are treated as architectural decisions that embody the principles of low coupling and deployment independence.",N/A,"- Inter-Service Coupling through Database:
+---> No persistent data storage;
+---> Database per Service;
+---> Shared Database.
+
+- Inter-Service Coupling through Synchronous Invocations:
+---> Asynchronous communication (Publish/Subscribe, Messaging, Event Sourcing)
+---> Synchronous invocations.
+
+- Inter-Service Coupling through Shared Services:
+---> No shared services;
+---> direct, transitive, or cyclic service dependencies",Rules are defined as architectural decision options documented in the meta-model. Each option is tied to practices/patterns and their impacts on microservice tenets. An ordinal rating scheme was created to measure support or violation of practices.,The implemented architecture is recovered via static code analysis and reconstruction into component models (using CodeableModels). These models are then assessed for conformance.,"Represented as component-and-connector models, instantiated in Python-based meta-models (CodeableModels), with PlantUML-generated diagrams.","- Model the system from code/documentation.
+- Define decisions and options.
+- Manually assess (“ground truth”) support/violation.
+- Compute quantitative metrics for each decision.
+- Apply ordinal regression analysis to validate metric predictions","- CodeableModels (Python) for meta-modeling.
+- PlantUML for visualization.
+- R (rms package) for regression analysis.
+- Public repositories (GitHub, blogs) as system sources","- Services share databases.
+- Synchronous communication dominates.
+- Services are directly, transitively, or cyclically shared.
+
+Violations measured by metrics like DTU, SDBI, SIC, ACU, DSS, TSS, CDD.","- Limited generalization (case systems were of moderate size/complexity).
+- Risk of bias in manual modeling.
+- Need to map source code to models (not yet automated).
+- Possible external validity issues for larger, more complex systems"
+26/08/2025 10:25:09,S5,Metrics for Assessing Architecture Conformance to Microservice Architecture Patterns and Practices,"- Evangelos Ntentos
+- Uwe Zdun
+- Konstantinos Plakidas
+- Sebastian Meixner
+- Sebastian Geiger",Conference,International Conference on Service-Oriented Computing (ICSOC),2020,Microservices,"The study does not provide a representation of the planned architecture; instead, it considers patterns and best practices in microservices. These aspects are treated as architectural decisions that embody the principles of low coupling, observability and deployment independence.",N/A,"- External API: Reverse Proxy, API Gateway, Backends for Frontends, API Composition.
+
+- Inter-service message persistence: Messaging, Shared Database, Outbox/Transaction Log Tailing, Event Sourcing.
+
+- End-to-end tracing: Distributed Tracing (on services/gateways), Publish/Subscribe, Event Logging",Rules are defined as architectural decision options documented in the meta-model. Each option is tied to practices/patterns and their impacts on microservice tenets. An ordinal rating scheme was created to measure support or violation of practices.,The implemented architecture is recovered via static code analysis and reconstruction into component models (using CodeableModels). These models are then assessed for conformance.,"Represented as component-and-connector models, instantiated in Python-based meta-models (CodeableModels), with PlantUML-generated diagrams.","- Select real-world systems/variants (24 models).
+- Manually assess support/violation (ground truth).
+- Define metrics for each decision.
+- Compute metrics on models.
+- Apply ordinal regression analysis to validate metric predictability.","- CodeableModels (Python) for meta-modeling.
+- PlantUML for visualization.
+- R (rms package) for regression analysis.
+- Public repositories (GitHub, blogs) as system sources","Violations occur when decision options fail to support expected patterns:
+
+- Direct traffic without API Gateway (loose coupling violation).
+- Non-persistent communication (reliability violation).
+- Lack of distributed tracing (observability violation).
+
+Such violations are quantified by metrics like CCF, APIC, SMP, SDB, OES, SFT, SICC, SIES","- Case systems were medium-sized → limited generalization.
+- Risk of bias from manual modeling.
+- Possible omission of architecture elements due to limited sources.
+- Generalization to larger systems may require meta-model extensions."
+27/08/2025 10:37:35,S6,Applying a Multi-platform Architectural Conformance Solution in a Real-world Microservice-based System,"- Elena A. Araujo
+- Álvaro M. Espíndola
+- Vinicius Cardoso Garcia
+- Ricardo Terra",Conference,"Brazilian Symposium on Software Components, Architectures, and Reuse (SBCARS)",2020,Microservices,"The planned architecture is defined via DCL+ architectural constraints, which specify both internal structural dependencies of each microservice and communication restrictions between microservices (allowed, forbidden, required)",Evolution is handled by adapting DCL+ constraints throughout the lifecycle. The process includes review and validation by the chief architect to ensure that constraints evolve consistently with system modifications.,"- Structural (DCL specifications)
+- Communication (DCL+ specifications - new dependency type called communicate)","Rules are specified in DCL/DCL+ textual files including: (a) microservice info (URL, repository, language), (b) structural constraints, (c) communication constraints. Validation is conducted together with the system architect.","Performed via static code analysis:
+- Communication extractors (analysis of annotations).
+- Structural dependency extractors (Java, JS and C#).
+
+They identify service invocations and internal dependencies","The implemented architecture is represented as:
+- Textual constraints in DCL+.
+- Dependency triples [source-class, type, target-class].
+- Graphs of communication between modules and microservices","- Specify constraints in DCL+.
+- Extract communications/dependencies from source code.
+- Check extracted dependencies against planned constraints.
+- Report divergences (violations) and absences (missing expected dependencies)","- DCL+check (proposed tool).
+- piDCLcheck (for internal dependencies).
+- Extractors for Java, JavaScript, C#.","In the case of communication between microservices, the approach consists of analyzing whether each established communication is allowed or not, according to the predefined communication constraints. For this purpose, the Communication Checker module is used. Violations are visualized in a communication graph between microservices, with colors indicating the type of constraint that was violated.
+
+For structural code analysis, the Structural Design Checker is used by applying piDCLcheck. The number of violations is presented directly in the DCL description.","- Requires access to full source code.
+- Cannot detect dynamic/configuration-based communications (possible false negatives).
+- Limited language/framework coverage.
+- Relies on architects’ knowledge for correct specification of rules"
+28/08/2025 09:41:06,S7,Freshening the Air in Microservices: Resolving Architectural Smells via Refactoring,"- Antonio Brogi
+- Davide Neri
+- Jacopo Soldani",Conference,International Conference on Service-Oriented Computing (ICSOC),2020,Microservices,"The planned architecture is defined according to microservice principles (horizontal scalability, failure isolation, decentralization). It uses µTOSCA (an extension of TOSCA) to represent architectures as typed graphs including services, data stores, and communication patterns. The architecture is represented in µTOSCA as a typed graph (nodes = services, data stores, brokers/routers; edges = interactions). Diagrams and formal specifications are provided.",N/A,"- API Gateway;
+- Circuit Breakers/Timeout;
+- No shared persistence.","Rules are formalized in µTOSCA as well-formedness conditions and relationship properties (dynamic discovery, circuit breaker, timeout). Architectural decisions are documented as smells + associated refactorings.",No automated code/runtime extraction; the architecture is manually modeled in µTOSCA.,N/A,"- Model architecture in µTOSCA.
+- Verify well-formedness conditions.
+- Identify architectural smells automatically.
+- Suggest possible refactorings.
+- Update the model with selected refactoring.","- µTOSCA (TOSCA-based meta-model).
+- µFreshener (prototype tool with GUI).
+- Graph-based representation of services and interactions","Four main smells identified:
+- No API Gateway.
+- Endpoint-based service interaction.
+- Wobbly service interaction (no failure tolerance).
+- Shared persistence (multiple services accessing the same DB)","- Architecture must be manually modeled (no automation yet).
+- Smells indicate potential violations, not always real issues (may be contextually justified).
+- Refactoring application is not automated (only the model is updated).
+- Scalability to large-scale systems still needs validation"
+02/09/2025 16:29:55,S8,Evaluating and Improving Microservice Architecture Conformance to Architectural Design Decisions,"- Evangelos Ntentos;
+- Uwe Zdun
+- Konstantinos Plakidas; 
+- Sebastian Geiger",Conference,International Conference on Service-Oriented Computing (ICSOC),2021,Microservices,The planned architecture is defined through Architectural Design Decisions (ADDs) represented in a component-and-connector metamodel. Each ADD is documented as a decision with alternatives (options) and consequences on microservice principles.,N/A,"Rules derived from ADDs include:
+- External API (API Gateway, BFF, API Composition).
+- Inter-service message persistence (Messaging, Event Sourcing, Outbox).
+- End-to-end tracing (Distributed Tracing, Logging, Pub/Sub).
+- Loose coupling (Database per Service, asynchronous communication, no shared services)","Rules and decisions are defined in the Python-based metamodel (CodeableModels). Each decision has explicit options and is associated with generic, technology-independent metrics that assess support or violation.","The implemented architecture is recovered through static code analysis and manual modeling in CodeableModels, reconstructing component models that reflect the implementation.","The current architecture is represented as component-and-connector models in Python, with automatic PlantUML diagram generation and quantitative metric calculation.","- Define relevant ADDs.
+- Model decision options.
+- Compute metrics on real system instances.
+- Compare metrics with “ground truth” (manual assessment).
+- Apply ordinal regression to validate predictive power of metrics.","- CodeableModels (Python) for meta-modeling.
+- PlantUML for visualization.
+- R (rms package) for ordinal regression.
+- GitHub repositories as case study sources","The approach defines algorithms described in natural language to identify ADD violations. These algorithms are applied to the tuples of architectural data obtained during architecture recovery. These tuples contain the description of the component and its connections. After identifying the violations, correction algorithms are proposed; however, the corrections are not performed automatically but are instead presented to the architect, who decides what should be done.","- Limited generalization (medium-sized systems studied).
+- Manual modeling may introduce bias.
+- Code-to-model mapping not fully automated.
+- Metrics may require adaptation for large-scale systems"
+03/09/2025 11:11:22,S9,Identifying Domain-Based Cyclic Dependencies in Microservice APIs Using Source Code Detectors,"- Patric Genfer;
+- Uwe Zdun.",Conference,European Conference on Software Architecture (ECSA),2021,Microservices,The study does not include the representation of the planned architecture but analyzes whether the current architecture creates dependency cycles of a technical or domain-based on microservice API operation level.,N/A,"- Services must not form communication cycles (strong or weak).
+- A microservice must not call its own API.
+- Every service must expose at least one public API operation.","Rules are defined as formal constraints in the graph model (C1–C3). Architectural decisions are evaluated with metrics (e.g., cycRatio, domCycRatio, techCycRatio) that classify dependencies as technical or domain-based.","The architecture is recovered from source code using modular, reusable detectors (based on PyParsing). They identify hot spots (APIs, connections, invocation patterns) and reconstruct the communication model in four phases (detection, call graph, path reduction, interconnection).",The current architecture is represented as a directed API-level communication graph. This is formalized in a UML-based metamodel with stereotypes for sync and async calls.,"- Reconstruct the communication model via detectors.
+- Apply metrics (cycRatio, domCycRatio, techCycRatio, cycMemberRatio).
+- Detect cycles (technical or domain-based).
+- Classify cycles as strong or weak.
+- Provide insights for architects to decide whether redesign is needed","- PyParsing (for detectors).
+- DFS and cycle detection algorithms (e.g., Tarjan, Johnson).
+- In-house tools for reconstructing graphs from code","- Strong cycles (same start and end API operation).
+- Weak cycles (same microservice, different endpoints).
+- Domain cycles (implicit async message dependencies).
+- Technical cycles (explicit sync dependencies)","- Requires initial effort to develop specific detectors.
+- Hard to handle runtime-generated endpoints or dynamic dependencies.
+- Scalability issues for large-scale systems.
+- Differentiating between “problematic” and intended business cycles needs expert judgment."
+04/09/2025 12:10:47,S10,Semi-automatic Feedback for Improving Architecture Conformance to Microservice Patterns and Practices,"- Evangelos Ntentos; 
+- Uwe Zdun; 
+- Konstantinos Plakidas; 
+- Sebastian Geiger.",Conference,International Conference on Software Architecture (ICSA),2021,Microservices,"The planned architecture is defined by Architectural Design Decisions (ADDs) tied to common microservice practices: External API, Inter-service Message Persistence, and Distributed Tracing. These ADDs are formalized in component-and-connector models.","Evolution is achieved through iterative feedback: after checking conformance, feedback is generated as explanations and refactoring suggestions. This feedback helps architects update and improve the planned architecture throughout the lifecycle.","- External API: clients must connect via API Gateway, Reverse Proxy, BFF, or API Composition.
+- Message Persistence: inter-service communication must use persistence mechanisms (messaging, Event Sourcing, Outbox, Log Tailing).
+- End-to-End Tracing: services must support distributed tracing directly or through connectors.","Rules and decisions are formalized as ADDs + options + constraints. Feedback is derived from detected violations and documented as human-readable explanations (why violation occurred, how to fix it).","The implemented architecture is recovered through static code analysis and manual modeling in CodeableModels, reconstructing component models that reflect the implementation.","The current architecture is represented as component-and-connector graphs, including stereotypes of elements (services, gateways, DBs, brokers, etc.). Quantitative metrics complement the models.","- Detect conformance violations.
+- Map violations to ADDs and violated options.
+- Generate explanatory feedback (diagnosis + suggestions).
+- Deliver feedback in textual and visual formats to architects.","- CodeableModels (Python) for meta-modeling.
+- PlantUML for visualization.
+- Public repositories (GitHub, blogs) as system sources","Violations are detected through the calculation of metrics. Once a violation is identified, code refactoring is suggested, in an iterative process. According to the authors, four iterations are sufficient to achieve a system free of architectural violations.","- Feedback must be understandable and actionable (clear explanations).
+- Hard to generalize feedback across different system contexts.
+- Manual modeling still required.
+- Limited scope (only 3 ADDs analyzed)"
+05/09/2025 09:49:21,S11,Assessing Architecture Conformance to Coupling-Related Infrastructure-as-Code Best Practices: Metrics and Case Studies,"- Evangelos Ntentos;
+- Uwe Zdun; 
+- Jacopo Soldani; 
+- Antonio Brogi;",Conference,European Conference on Software Architecture (ECSA),2022,Cloud Computing,"The planned architecture is defined via coupling-related Architectural Design Decisions (ADDs) in IaC:
+
+- System Coupling through Deployment Strategy (services in single vs. multiple execution environments).
+- System Coupling through Infrastructure Stack Grouping (how resources are grouped into stacks).
+
+Models include services, containers, VMs, cloud servers, databases, and infrastructure stacks",N/A,"- Services should be deployed in separate execution environments (Single Service per Execution Environment).
+- Infrastructure resources should be grouped in Service Stacks (each service in its own stack).
+- Avoid Monolith Stack (all infra in one stack) and Application Group Stack (multiple services per stack).
+- Micro Stacks are recommended when service sub-resources evolve at different rates.","Rules are defined as ADDs with options, documented using patterns and practices from gray literature (blogs, practitioner books), formalized into metrics producing either continuous values (0–1) or boolean values (true/false).","Performed via manual analysis of code and IaC scripts (Kubernetes, Terraform, Helm, Docker). Models of components and infrastructure were reconstructed from reference repositories.","The implemented architecture is represented as decomposition and deployment models, structured as node-and-connector graphs (services, containers, DBs, stacks, storage). Models are visualized and analyzed using Codeable Models.","- Reconstruct IaC model (components + infrastructure).
+- Compute coupling metrics (SEEC, SEE, MSD, AGSD, SES, MST, SPS, CPS).
+- Detect violations (Monolith Stack, shared execution environments).
+- Suggest improvements (migrate to Service Stack/Micro Stack).
+- Reassess in continuous delivery cycle","- Codeable Models (for model generation/visualization).
+- IaC scripts in Kubernetes, Terraform, Docker, Helm.","Violations are detected through the calculation of metrics, which indicate the identified violation.","- Model reconstruction is still manual and effort-intensive.
+- Boolean metrics may yield ambiguous results in large models.
+- System variants were created by the authors themselves, which may limit external validity.
+- Scalability for larger, industrial systems still needs validation."
+08/09/2025 11:03:12,S12,Assessing Architecture Conformance to Security-Related Practices in Infrastructure as Code Based Deployments,"- Evangelos Ntentos; 
+- Uwe Zdun; 
+- Jacopo Soldani; 
+- Antonio Brogi ",Conference,European Conference on Software Architecture (ECSA),2022,Cloud Computing,"The planned architecture is defined through security-related Architectural Design Decisions (ADDs) in IaC:
+- Security Observability (server monitoring, metrics, centralized logging, availability).
+- Access Control (SSL/TLS, token-based authentication, API keys, SSO).
+- Traffic Control (Ingress and Egress rules via security groups/firewalls).",N/A,"- Security Observability (server monitoring, metrics, centralized logging, availability).
+- Access Control (SSL/TLS, token-based authentication, API keys, SSO).
+- Traffic Control (Ingress and Egress rules via security groups/firewalls)","Rules are formalized as ADDs with decision options. Each option is mapped into quantitative metrics (0–1 scale), allowing measurement of support level (fully, partially, or not supported).","The implemented architecture is recovered from IaC scripts (Terraform, Ansible, Kubernetes, Docker) using detectors that transform code into deployment models. This extraction generates diagrams with Codeable Models/PlantUML.","The architecture is represented as deployment models of nodes and connectors, including servers, containers, VMs, logging/monitoring services, authentication mechanisms, and traffic control rules.","- Extract IaC model (manual or detector-based).
+- Compute metrics for each ADD.
+- Compare metrics with ground truth (expert-reviewed).
+- Apply ordinal regression analysis to check prediction accuracy.
+- Classify system on a conformance scale (++ to −−).","- Codeable Models (Python).
+- PlantUML for visualization.
+- IaC scripts: Terraform, Ansible, Kubernetes, Docker.
+- Automatic detectors for model reconstruction.
+- R (rms package) for ordinal regression","- Missing full observability (logs, metrics, availability).
+- Use of plaintext authentication.
+- Lack of SSO or strong authentication.
+- Configurations without Ingress/Egress traffic control across all nodes","- Many analyzed systems are small-scale or demonstrative, limiting external validity.
+- Some system variants were created by the authors themselves.
+- Model reconstruction still requires manual effort in some cases.
+- Simple metrics may not capture complex real-world security scenarios"
+08/09/2025 11:31:57,S13,API Description-Based Conformance Assessment of Architectural Design Decision,"- Apitchaka Singjai; 
+- Uwe Zdun.",Conference,International Conference on Service-Oriented System Engineering (SOSE),2022,Microservices,"The planned architecture is defined via API-related Architectural Design Decisions (ADDs), in particular the Link Mapping Decision (LMD), which specifies how links between domain model elements should be exposed in API endpoints.",N/A,"- Not exposing the link via the API.
+- Using distributed/hypermedia links in the payload (e.g., REST URIs).
+- Passing object identifiers in the payload.
+- Embedding linked data directly in the payload.
+
+Each option is associated with API design patterns such as Linked Information Holder, Object Identifier, Embedded Entity","Rules are derived from API design practices and patterns, formalized into an ordinal scoring scheme, automatically applied to OpenAPI descriptions for conformance assessment.","The implemented architecture is recovered from API descriptions (OpenAPI). A custom OpenAPI parser extracts endpoints, operations, and data elements, reconstructing the mapping between domain models and APIs.","The current architecture is represented as API contracts and OpenAPI trees, mapping endpoints, operations, and data elements into a hierarchical model.","- Parse OpenAPI specification.
+- Identify decision options applied (LMD).
+- Automatically evaluate against ordinal scoring scheme.
+- Compare with ground truth from manual assessment.
+- Return endpoint-level conformance results","- OpenAPI/Swagger/RAML.
+- Custom OpenAPI parser.
+- Python (Pandas, NumPy) for analysis.","Detected issues include:
+- Not offering required links via API.
+- Misuse of Embedded Data vs. Distributed Links.
+- Ambiguity between Object ID and Embedded Data.
+
+Such violations affect data consistency, client-server coupling, and API evolvability.","- Difficulty in automatically distinguishing Object ID vs. Embedded Data.
+- Dependence on OpenAPI specification quality (e.g., missing operationId).
+- Validity threats: practitioner interpretation bias, limited dataset size.
+- Generalization to other ADDs not yet validated."
+10/09/2025 10:31:25,S14,Conformance assessment of Architectural Design Decisions on API endpoint designs derived from domain models,"- Apitchaka Singjai;
+- Uwe Zdun;",Journal,Journal of Systems and Software (JSS),2022,Microservices,"The planned architecture is defined via endpoint-level API Architectural Design Decisions (ADDs), focusing on how API operations should be modeled to correctly reflect domain entities and relations.",N/A,"- Link Mapping Decision
+- Operation Design Decision
+- Resource Segregation Decision","Rules are defined as endpoint-specific ADDs, formalized into an ordinal scoring scheme applied to OpenAPI descriptions. Documents used: API contracts (OpenAPI).","The implemented architecture is recovered automatically from OpenAPI specifications (YAML/JSON) using a custom parser that extracts endpoints, operations, and parameters.","The current architecture is represented as OpenAPI trees and API contracts, mapping endpoints and operations to domain entities.","- Parse OpenAPI specification.
+- Extract endpoints and operations.
+- Assess operations against ADDs.
+- Assign ordinal scores per endpoint.
+- Compare with manual assessments (ground truth)","- OpenAPI/Swagger/RAML.
+- Custom OpenAPI parser.
+- Python (Pandas, NumPy) for analysis.","- Endpoints not reflecting domain entities.
+- Redundant or incoherent operations.
+- RESTful semantic violations (misused methods).
+- Incomplete endpoints for modeling relations","- Limited generalization since the study focuses only on endpoint-level decisions.
+- Dependence on OpenAPI specification quality.
+- Hard to capture high-level semantics from technical descriptions alone.
+- Dataset limitations (small, public APIs only)"
+10/09/2025 11:39:04,S15,Detecting and Resolving Coupling-Related Infrastructure as Code Based Architecture Smells in Microservice Deployments,"- Evangelos Ntentos; 
+- Uwe Zdun; 
+- Ghareeb Falazi; 
+- Uwe Breitenbücher; 
+- Frank Leymann;",Conference,International Conference on Cloud Computing (CLOUD),2023,IoT,"The planned architecture is defined through coupling-related ADDs in IaC:
+- Deployment Strategy (each service should have its own execution environment).
+- Infrastructure Stack Grouping (each service should have its own stack).
+
+These ADDs enforce best practices of independence and loose coupling .",N/A,"- System Coupling through Deployment Strategy;
+- System Coupling through Infrastructure Stack Grouping;","Rules and decisions are formalized as ADD options, documented in metrics (e.g., SEEC, SEE, AGSD, MST). Metrics determine architectural conformance or violations, supporting feedback and resolution.","The implemented architecture is recovered from IaC scripts (Terraform, Kubernetes, Docker, Helm). Detectors extract deployment component-and-connector models, representing services and stacks.","The current architecture is represented as deployment graphs of services and stacks, analyzed with quantitative metrics and visualized with Codeable Models.","- Extract IaC models.
+- Apply coupling metrics.
+- Detect coupling smells (Monolith Stack, Group Stack).
+- Generate feedback on violations.
+- Apply automatic resolution (refactoring).
+- Reassess conformance after refactoring .","- Codeable Models for visualization.
+- IaC scripts (Terraform, Kubernetes, Helm, Docker).
+- Automated smell detection and refactoring algorithms.","- Monolith Stack (all services in one stack).
+- Application Group Stack (multiple services grouped).
+
+Such smells increase coupling and reduce independent deployability .","- Generalization: evaluation conducted on benchmark systems (Sock Shop, eShopOnContainers, Robot Shop).
+- Scalability to real-world, large-scale systems still needs validation.
+- Not all smells can be automatically resolved (some require human intervention)."
+11/09/2025 09:01:50,S16,Extracting the Architecture of Microservices: An Approach for Explainability and Traceability,"- Pierre-Jean Quéval; 
+- Uwe Zdun;",Conference,European Conference on Software Architecture (ECSA),2023,Microservices,"The planned architecture is defined by microservice-related architectural decisions focusing on security and best practices, represented in Component & Connector (C&C) models. These models capture services, dependencies, and security annotations.",N/A,"- Identification of services and dependencies.
+- Detecting use of authentication/configuration links.
+- Checking connectors for security annotations (e.g., credentials, authentication scopes)","Rules are codified in generic and specific detectors:
+- Generic detectors: common patterns like XML, Docker, POM files.
+- Specific detectors: Spring annotations (@EnableDiscoveryClient, etc.).
+
+Decisions are evaluated against extracted models and compared with a manual ground truth","The implemented architecture is recovered via static source code analysis, in three steps:
+- Tree abstraction (TreeReader).
+- Exploratory algorithm using detectors.
+- Generation of C&C models.","The architecture is represented as Component & Connector (C&C) models, enriched with security annotations and traces linking each element to its original source code. ","- Automatic extraction of C&C models.
+- Comparison with manual models (ground truth).
+- Validation of security annotations.
+- Generation of JSON traces linking decisions to code lines.","- TreeReader + generic/specific detectors.
+- JSON traces for traceability.
+- Component & Connector models (automatic generation).","- Differences in naming conventions between manual and automatic extraction.
+- Missing contextual security annotations in automatic extraction.
+- Some authentication scope connectors identified manually were not detected automatically","- Dependence on quality and diversity of detectors.
+- Hard to capture complex contextual characteristics (e.g., authentication scopes).
+- Limited scalability without automatic detector generation.
+- Need for formalizing naming conventions for better usefulness."
+11/09/2025 10:37:09,S17,DOMICO: Checking conformance between domain models and implementations,"- Chenxing Zhong; 
+- He Zhang; 
+- Huang Huang; 
+- Zhikun Chen; 
+- Chao Li; 
+- Xiaodong Liu; 
+- Shanshan Li;",Journal,Journal of Software: Practice and Experience (JSPE),2024,Microservices,"The planned architecture is defined via domain models, describing entities and relationships. These models serve as the baseline to assess whether microservice APIs properly reflect domain concepts.",N/A,"- Entity naming.
+- Entity relationships.
+- Associations in API endpoints.
+- Correct mapping of domain attributes in parameters and payloads .",Rules are formalized as constraints derived from the domain model. Each rule is encoded in the DOMICO framework and automatically applied to API specifications (OpenAPI).,"The implemented architecture is recovered from API descriptions (OpenAPI/Swagger), which are parsed to extract entities, endpoints, and parameters, enabling mapping to the domain model.","The current architecture is represented as API contracts (OpenAPI) enriched with detected domain entities, plus domain model diagrams for comparative analysis.","- Extract domain model.
+- Parse OpenAPI APIs.
+- Map entities and attributes between domain and API.
+- Detect inconsistencies and violations.
+- Generate DOMICO conformance report.","- DOMICO framework.
+- OpenAPI/Swagger.
+- Parsing and semantic mapping algorithms.","- Naming inconsistencies between domain entities and endpoints.
+- Missing domain attributes in APIs.
+- Domain relationships not represented in endpoints.
+- Redundant or incorrect parameters in API operations.","- Difficulty in capturing complete semantics between domain models and APIs.
+- Dependence on domain model quality.
+- Scalability issues for large-scale systems."
+16/09/2025 07:54:49,S3,Monitoring Behavioral Compliance with Architectural Patterns Based on Complex Event Processing,"- Christoph Krieger
+- Uwe Breitenbücher
+- Michael Falkenthal
+- Frank Leymann
+- Vladimir Yussupov
+- Uwe Zdun",Conference,European Conference on Service-Oriented and Cloud Computing (ESOCC),2020,Microservices,"The study does not provide a representation of the system’s architecture but rather of the Architectural Design Decisions (ADDs), which define the architectural rules to be followed during development.",N/A,"- Rate Limiting – restrict requests per client.
+- Circuit Breaker – trip after a threshold of failures.
+- Watchdog – replace failed instances.","Rules and decisions are derived from architectural patterns and represented as PCRs (Pattern Compliance Rules) written in EPL (Event Processing Language), maintained in a PCR repository, supported by instrumentation templates and ADD documentation .","The implemented architecture is recovered through runtime monitoring of events emitted by instrumented components (HTTP requests, heartbeats, service responses), processed by a Complex Event Processing (CEP) engine .","Represented indirectly through event streams and applied PCRs in the CEP engine. No traditional diagrams are used; instead, behavioral event patterns model the architecture.","Process:
+- Select relevant patterns.
+- Choose/adapt PCRs.
+- Instrument the application.
+- Configure compliance monitor.
+- Detect real-time violations .","- Esper CEP Engine (EPL)
+- RabbitMQ (messaging)
+- AspectJ (instrumentation without code changes)
+- Docker/Docker Swarm (deployment)","Approaches for detecting nonconformance with architecture rules and decisions, as well as preventing violations of the planned architecture.
+Detected when runtime behavior deviates from intended patterns:
+- Exceeding request limits (Rate Limiting).
+- Continuous failures without circuit opening (Circuit Breaker).
+- Failed instances not replaced (Watchdog).
+
+The detection of violations is carried out through the monitoring of runtime data, collected and processed using EPL. For each pattern, a specific query was defined to identify violations.","- Difficulty translating patterns into EPL.
+- Requires experts in event languages.
+- Risk of architectural drift due to manual reconfiguration.
+- Not all patterns can be adequately formalized in event rules ."

@@ -1,0 +1,24 @@
+A1 - Timestamp
+A2 - ID
+A3 - Title
+A4 - Authors
+A5 - Publication type
+A6 - Publication venue
+A6.1 - Publication year
+
+A7 - Distributed system type
+
+A8 - Planned architecture definition
+A9 - Planned architecture evolution
+A10 - List of architectural rules
+A11 - Rules and decisions definition
+
+A12 - Implemented architecture recovery
+A13 - Current architecture representation
+
+A14 - Architecture Conformance Checking (ACC) process description
+A15 - ACC technologies
+
+A16 - Architectural violations
+
+A17 - Challenges
