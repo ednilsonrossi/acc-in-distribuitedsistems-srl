@@ -52,7 +52,7 @@ Searches were conducted in the following digital libraries:
 The search string was constructed to include synonyms for distributed systems, asynchronous communication, and architectural conformance checking.  
 The exact strings used for each database are provided in:
 
-➡️ [Search String](./search-string/)
+➡️ [Search String](./search-string.md)
 
 ### 4.3 Search Execution
 
