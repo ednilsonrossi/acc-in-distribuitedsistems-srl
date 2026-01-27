@@ -44,19 +44,18 @@ Searches were conducted in the following digital libraries:
 - **ACM Digital Library**
 - **IEEE Xplore**
 - **Scopus**
-- **ScienceDirect**
 - **Web of Science**
 
 ### 4.2 Search String
 
-The search string was constructed to include synonyms for distributed systems, asynchronous communication, and architectural conformance checking.  
-The exact strings used for each database are provided in:
+The search string was designed to capture studies addressing architectural conformance checking in microservice-based systems, incorporating alternative terms related to microservices, cloud-native and distributed architectures, as well as asynchronous and message-driven communication styles.
+The exact search strings applied to each digital library are provided in:
 
 ➡️ [Search String](./search-string.md)
 
 ### 4.3 Search Execution
 
-The search was executed in **March 2025** using the native search engines of each database.
+The search was executed in **January 2026** using the native search engines of each database.
 
 ---
 
@@ -66,21 +65,23 @@ The selection process follows **Kitchenham’s guidelines**.
 
 ### 5.1 Inclusion Criteria (IC)
 
-- **IC1:** Papers explicitly addressing Architectural Conformance Checking (ACC).  
-- **IC2:** Papers discussing phases or elements of ACC, when ACC is a core focus.  
-- **IC3:** Papers presenting methods, techniques, tools, case studies, or empirical evaluations related to ACC.
+- **IC1:** Studies that explicitly investigate Architectural Conformance Checking (ACC) in software systems.
+- **IC2:** Studies that propose, analyze, or evaluate methods, techniques, approaches, tools, or frameworks for ACC.
+- **IC3:** Empirical studies (e.g., experiments, case studies, industrial reports) in which ACC is a primary research concern.
+- **IC4:** Studies addressing ACC in microservice-based systems, including cloud-native and event-driven distributed architectures explicitly aligned with the microservices paradigm.
 
 ### 5.2 Exclusion Criteria (EC)
 
-- **EC1:** Conference proceedings volumes.  
-- **EC2:** White papers, short papers, or position papers.  
-- **EC3:** Papers not written in English.  
-- **EC4:** Secondary studies (SLRs, MLRs, surveys).  
-- **EC5:** Papers not addressing ACC.  
-- **EC6:** Papers not addressing ACC in distributed systems.  
-- **EC7:** Papers misaligned with the research questions.  
-- **EC8:** Papers without full-text availability.  
-- **EC9:** Theses, dissertations, or monographs.
+- **EC1:** Studies that do not address Architectural Conformance Checking as a central topic.
+- **EC2:** Studies that discuss software architecture in general without addressing conformance, compliance, or consistency.
+- **EC3:** Secondary studies, such as Systematic Literature Reviews (SLRs), Mapping Studies (SMS), Multivocal Reviews (MLRs), or surveys.
+- **EC4:** Non–peer-reviewed publications, including white papers, technical reports, position papers, posters, or extended abstracts.
+- **EC5:** Short papers lacking sufficient methodological detail to assess the proposed approach. 
+- **EC6:** Studies not written in English.
+- **EC7:** Studies without full-text availability.
+- **EC8:** Theses, dissertations, monographs, or books.
+- **EC9:** Studies that are clearly misaligned with the research questions, even if they mention ACC-related terms.
+
 
 ### 5.3 Selection Stages
 

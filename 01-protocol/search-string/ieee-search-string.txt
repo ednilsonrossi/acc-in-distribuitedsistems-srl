@@ -1,7 +1,0 @@
-Advanced Search
-
--> Term One
-"distributed system" OR microservice OR microservices OR "event-driven" OR "asynchronous communication" OR "message-based" OR "message broker" OR "pub*sub*"
-
--> Term Two
-"architectural conformance verification" OR "architecture compliance" OR "architecture conformance" OR "architecture rule enforcement" OR "design rule checking" OR "conformance analysis" OR "conformance check*" OR "architect* test"

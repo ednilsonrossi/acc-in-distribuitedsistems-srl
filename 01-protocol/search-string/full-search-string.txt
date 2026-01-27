@@ -1,3 +1,0 @@
-("distributed system" OR microservice OR microservices OR "event-diven" OR "asynchronous communication" OR "message-based" OR "message broker" OR "publish/subscribe" OR "pub/sub" OR "publish-subscribe" OR "pub-sub")
-AND
-("architectural conformance checking" OR "architectural compliance checking" OR "architectural conformance verification" OR "architecture compliance" OR "architecture conformance" OR "architecture rule enforcement" OR "design rule checking" OR "conformance analysis" OR "conformance check" OR "conformance checking" OR "architecture test" OR "architectural test")

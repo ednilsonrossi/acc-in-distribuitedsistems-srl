@@ -1,3 +1,0 @@
-("distributed system" OR microservice* OR "event-driven" OR "asynchronous communication" OR "message-based" OR "message broker" OR "pub*sub*")
-AND
-("architect* conformance" OR "architect* compliance" OR "architect* check*" OR "architect* rule* enforc*" OR "design rule* check*" OR "architect* conformance analysis" OR "conformance check*" OR "architect* test*")
